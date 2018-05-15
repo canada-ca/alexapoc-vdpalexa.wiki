@@ -1,5 +1,3 @@
-# Resources
-
 * [Alexa resources on GitHub](https://github.com/alexa)
 * [Alexa developer portal](https://developer.amazon.com/alexa)
 * [Voice Design Guide](https://developer.amazon.com/designing-for-voice/)
