@@ -1,5 +1,5 @@
 ## Alexa
-* [Alexa developer resources on GitHub (including SDKs](https://github.com/alexa)
+* [Alexa developer resources on GitHub (including SDKs)](https://github.com/alexa)
 * [Alexa developer portal](https://developer.amazon.com/alexa)
 * [Alexa Voice Design Guide](https://developer.amazon.com/designing-for-voice/)
 * [Alexa Skills Kit](https://developer.amazon.com/alexa-skills-kit)
