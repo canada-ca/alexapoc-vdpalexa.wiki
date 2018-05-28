@@ -1,7 +1,8 @@
 ## Alexa
-* [Alexa resources on GitHub](https://github.com/alexa)
+* [Alexa developer resources on GitHub (including SDKs](https://github.com/alexa)
 * [Alexa developer portal](https://developer.amazon.com/alexa)
-* [Voice Design Guide](https://developer.amazon.com/designing-for-voice/)
+* [Alexa Voice Design Guide](https://developer.amazon.com/designing-for-voice/)
+* [Alexa Skills Kit](https://developer.amazon.com/alexa-skills-kit)
 * [Voice UI Design for Alexa Skills](https://www.pullstring.com/user-interface-design-for-alexa-skill-authors)
 
 ## Google Voice Assistant
