@@ -1,5 +1,6 @@
 To develop for Amazon Alexa in NodeJS, you will need the following installed on your computer:
 * [NodeJS v8.10 or greater](https://nodejs.org/en/download/) (to match AWS Lambda NodeJS version)
+* [Python](https://www.python.org/downloads/) (dependency required by the Alexa Skill Kit Command Line Interface)
 * [Alexa Skill Kit Command Line Interface (ASK CLI)](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html)
 * Text editor (e.g., [Visual Studio Code](https://code.visualstudio.com/Download))
 * [Git](https://git-scm.com/downloads)
