@@ -2,6 +2,7 @@
 
 # English contents
 [[Resources]]
+[[Training]]
 
 # Contenus en français
 [[Ressources]]
