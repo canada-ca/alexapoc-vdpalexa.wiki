@@ -17,7 +17,7 @@ JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScrip
 * [Async functions - making promises friendly (Google Developers)](https://developers.google.com/web/fundamentals/primers/async-functions)
 * [JavaScript Promises: an Introduction (Google Developers)](https://developers.google.com/web/fundamentals/primers/promises)
 * [Promises, async/await (The Modern JavaScript Tutorial)](https://javascript.info/async)
-
+* [NodeJS for Building Alexa Skills - Video #5: Using Promises, async & await](https://www.youtube.com/watch?v=Ze6krw1W-mg&index=6&list=PLQm9P1qjjvxve36zlBLZ8i2_fhMjdgN0r) from Dabble Lab
 # Node.js
 
 ## Node.js Tutorials
@@ -40,7 +40,7 @@ Advanced courses if interested - _not required for the Alexa POC_
 
 ## Alexa Videos
 * [Amazon Alexa Development 101](https://www.youtube.com/watch?v=QkbXjknPoXc) on YouTube
-* [In-depth Alexa tutorials from Dabble Lab](https://www.youtube.com/channel/UCfY-LopSxGekh9LruXLjffg/playlists) from the creator of Amazon Alexa Development 101 on YouTube
+* [In-depth Alexa tutorials](https://www.youtube.com/channel/UCfY-LopSxGekh9LruXLjffg/playlists) from Dabble Lab - the creator of Amazon Alexa Development 101 on YouTube
 * Prime Your Skills For Prime Day [Blog Post](https://developer.amazon.com/blogs/alexa/post/2b9f00a1-551e-461a-ae13-88b3323b353f/how-to-prime-your-skill-for-prime-day) and [webinar](https://www.twitch.tv/videos/283810575) on twitch.tv
 * [Amazon Alexa Twitch.tv Channel](https://www.twitch.tv/amazonalexa/videos/all)
 
