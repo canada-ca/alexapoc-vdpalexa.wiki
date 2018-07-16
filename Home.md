@@ -6,6 +6,8 @@
 * [[Training]]
 * [[Design]]
 * [[Implement]]
+* [[Test]]
+* [[Publish]]
 * [[Resources]]
 * [[Known Issues]]
 
@@ -15,6 +17,8 @@
 * [[Matériel d'apprentissage|Training]] (en anglais)
 * [[Conception|Design]] (en anglais)
 * [[Implémentation|Implement]] (en anglais)
+* [[Vérification|Test]] (en anglais)
+* [[Publication|Publish]] (en anglais)
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
 
