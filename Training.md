@@ -51,4 +51,4 @@ Advanced courses if interested - _not required for the Alexa POC_
 * [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
 
 ## Known Issues
-Please refer to the [[Known Issues]] page for possible problems that you could facing during the training.
+Please refer to the [[Known Issues]] page for possible problems related to the deployment of code samples where the AWS Lambda defaults to Node.js 6.10 instead of 8.10.
