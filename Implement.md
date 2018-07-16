@@ -1,0 +1,2 @@
+# Building your first skill
+* [Building Alexa Skills from Scratch - From Script to VUI [Episode 4]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
