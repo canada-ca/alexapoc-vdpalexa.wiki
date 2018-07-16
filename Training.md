@@ -1,10 +1,15 @@
+On this page, you will find tutorials, webinars and sample code for
+* JavaScript
+* Node.js
+* Amazon Alexa
+
 # JavaScript 
 JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
 
 ## JavaScript Tutorials
-* [JavaScript Guide (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-* [A re-introduction to JavaScript (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
-* [JavaScript portal (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) from Mozilla Developer Network
+* [A re-introduction to JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript) from Mozilla Developer Network
+* [JavaScript Portal](https://developer.mozilla.org/en-US/docs/Web/JavaScript) from Mozilla Developer Network
 * [The Modern JavaScript Tutorial](https://javascript.info/)
 
 ## Asynchronous programming and promises
