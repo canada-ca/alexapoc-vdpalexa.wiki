@@ -1,0 +1,15 @@
+# Getting Started
+
+## Account Setup
+* Get an [Amazon Developer Account](http://developer.amazon.com/)
+* Get an [Amazon Web Services Account](http://aws.amazon.com/)
+
+## Developer Tools
+* For Windows, install [Python 3.6](https://www.anaconda.com/download/#windows)
+* Install [Node.js 8.10](https://nodejs.org/en/download/)
+* Install [Git](https://git-scm.com/downloads) and [GitHub Desktop](https://desktop.github.com/)
+* Install [Visual Studio Code](https://code.visualstudio.com/download)
+* Install [Amazon Skills Kit Command Line Interface](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) (ASK CLI)
+
+## Instructional Videos
+* [Getting Started](https://skilltemplates.com/docs/getting-started/) from Dabble Lab
