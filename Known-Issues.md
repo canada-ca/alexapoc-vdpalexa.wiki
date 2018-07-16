@@ -35,7 +35,16 @@ Several code sample are built to work with Node.js 8.10. However, when deploying
 * Type the invocation name one more time
   * You should see your skill come alive
 
-## Language Settings
+## Language Related Issues
 ### English(US) vs. English(CA)
 It's important to develop skills in the preferred language of the end users. But when it comes to English, the user may have left the Echo device in its default language English (US). In that case, Alexa Skills developed uniquely in English (CA) will not work. Be sure to set your Echo device in the language for which the skill is being developed.
 
+### Limitations of the Test tab of developer.amazon.com
+The Test tab in the developer.amazon.com website is a great place to interact with the Alexa Skills you just developed. But when it comes to audio testing, the website doesn't fully work.
+
+To test the audio capabilities of your Alexa Skills (e.g. Briefings), use any of the following:
+* Alexa app on your mobile device
+* Amazon Echo
+* Web-based Solutions
+  * [Echoism.io](https://echosim.io/welcome) by iQuarius Media that was mentioned in the following GitHub project [Alexa GitHub - Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game)
+* [Reverb](https://reverb.ai/) by RAIN Labs that was mentioned in the following tutorial video on [Building an Alexa flash briefing manager with Node.js]( https://youtu.be/OqMwmXag7-Q?list=PLQm9P1qjjvxve36zlBLZ8i2_fhMjdgN0r&t=818)
