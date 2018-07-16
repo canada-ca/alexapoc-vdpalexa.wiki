@@ -1,8 +1,9 @@
-# Alexa proof-of-concept Wiki / Wiki de la validation de principe pour Alexa
+# Alexa proof-of-concept Wiki | Wiki de l'étude de faisabilité d'Alexa
 
-# English contents
-[[Resources]]
-[[Training]]
+## English contents
+* [[Resources]]
+* [[Training]]
 
-# Contenus en français
-[[Ressources]]
+## Contenu en français
+* [[Ressources]]
+* [[Matériel d'apprentissage|Training]] (en anglais)
