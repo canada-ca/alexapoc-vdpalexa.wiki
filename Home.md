@@ -14,7 +14,7 @@
 * [[Installations|Setup]] (en anglais)
 * [[Matériel d'apprentissage|Training]] (en anglais)
 * [[Conception|Design]] (en anglais)
-* [[Implementation|Implement]] (en anglais)
+* [[Implémentation|Implement]] (en anglais)
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
 
