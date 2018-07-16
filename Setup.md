@@ -9,18 +9,13 @@ _It is recommend to use the same email address for all accounts_
 
 ## Developer Tools
 * For Windows, install Python from [Python.org](https://www.python.org/downloads/) or from [Anaconda](https://www.anaconda.com/download/#windows) _- dependency required by the Alexa Skill Kit Command Line Interface_
-* Install [Node.js 8.10](https://nodejs.org/en/download/) _- to match AWS Lambda NodeJS version_. It's is possible that you already had Node.js installed and configured to work with your workplace proxy server. To disable the proxy server run the following commands in the command prompt:
-```
-npm config rm proxy
-npm config rm https-proxy
-```
-* Install [Git](https://git-scm.com/downloads) and [GitHub Desktop](https://desktop.github.com/). It's is possible that you already had git installed and configured to work with a proxy server. To disable the proxy server run the following commands in the command prompt:
-```
-git config --global --unset http.proxy
-git config --global --unset https.proxy
-```
+* Install [Node.js 8.10](https://nodejs.org/en/download/) _- to match AWS Lambda NodeJS version_
+* Install [Git](https://git-scm.com/downloads) and [GitHub Desktop](https://desktop.github.com/)
 * Install [Visual Studio Code](https://code.visualstudio.com/download)
 * Install [Amazon Skills Kit Command Line Interface](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) (ASK CLI). On Windows, use the the [Command Prompt with elevated privileges](https://www.isumsoft.com/it/how-to-open-command-prompt-as-administrator-in-windows-10/) when installing ASK CLI.
+
+## Known Issues
+Please refer to the [[Known Issues]] page for possible problems related to the proxy configuration of Node.js npm and Git.
 
 ## Instructional Videos
 * [Getting Started](https://skilltemplates.com/docs/getting-started/) from Dabble Lab. This will show you how to setup your computer and configure the different accounts accordingly.
