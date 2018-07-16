@@ -15,13 +15,15 @@ Advanced courses if interested - _not required for the Alexa POC_
 # Amazon Alexa
 ## Alexa Tutorials
 * Travel Browser [code](https://github.com/robm26/travel-browser) and [webinar](https://www.twitch.tv/videos/283586720)
-* [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
 
 ## Alexa Videos
 * [Amazon Alexa Development 101](https://www.youtube.com/watch?v=QkbXjknPoXc) on YouTube
 * [In-depth Alexa tutorials from Dabble Lab](https://www.youtube.com/channel/UCfY-LopSxGekh9LruXLjffg/playlists) from the creator of Amazon Alexa Development 101 on YouTube
-* [Prime Your Skills For Prime Day](https://www.twitch.tv/videos/283810575) on twitch.tv
+* Prime Your Skills For Prime Day [Blog Post](https://developer.amazon.com/blogs/alexa/post/2b9f00a1-551e-461a-ae13-88b3323b353f/how-to-prime-your-skill-for-prime-day) and [webinar](https://www.twitch.tv/videos/283810575) on twitch.tv
 * [Amazon Alexa Twitch.tv Channel](https://www.twitch.tv/amazonalexa/videos/all)
 
 ## Alexa Courses
 * [Introduction to Alexa](https://www.codecademy.com/learn/learn-alexa) on codecacademy
+
+## Code Samples
+* [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
