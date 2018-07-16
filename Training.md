@@ -1,4 +1,4 @@
-On this page, you will find tutorials, webinars and sample code for
+On this page you will find tutorials, webinars and sample code to get you started with
 * JavaScript
 * Node.js
 * Amazon Alexa
