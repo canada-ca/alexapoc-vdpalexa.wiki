@@ -1,5 +1,5 @@
 # What is Alexa?
-* [What Is Alexa? An Introduction to Amazon's Voice Service](https://www.youtube.com/watch?v=UOEIH2l9z7c)
+* [What Is Alexa? An Introduction to Amazon's Voice Service](https://www.youtube.com/watch?v=UOEIH2l9z7c) video, 2016
 
 # What is Alexa Skills?
 * [Building Alexa Skills from Scratch - What Is an Alexa Skill? [Episode 2]](https://www.youtube.com/watch?v=EZnEkiAvv9k&index=2&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
