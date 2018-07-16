@@ -47,5 +47,5 @@ Advanced courses if interested - _not required for the Alexa POC_
 ## Alexa Courses
 * [Introduction to Alexa](https://www.codecademy.com/learn/learn-alexa) on codecacademy
 
-## Code Samples
+## Alexa Code Samples
 * [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
