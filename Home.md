@@ -1,4 +1,4 @@
-# Alexa proof-of-concept Wiki | Wiki de l'étude de faisabilité d'Alexa
+Alexa proof-of-concept Wiki | Wiki de l'étude de faisabilité d'Alexa
 
 ## English contents
 * [[Introduction]]
