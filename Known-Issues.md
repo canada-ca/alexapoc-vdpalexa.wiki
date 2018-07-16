@@ -34,3 +34,8 @@ Several code sample are built to work with Node.js 8.10. However, when deploying
 * Go back to your Test tab in your Alexa Developer Console
 * Type the invocation name one more time
   * You should see your skill come alive
+
+## Language Settings
+### English(US) vs. English(CA)
+It's important to develop skills in the preferred language of the end users. But when it comes to English, the user may have left the Echo device in its default language English (US). In that case, Alexa Skills developed uniquely in English (CA) will not work. Be sure to set your Echo device in the language for which the skill is being developed.
+
