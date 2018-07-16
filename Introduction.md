@@ -6,7 +6,7 @@
 # Is Alexa Skills and AWS Free?
 [Yes](https://developer.amazon.com/alexa-skills-kit/alexa-aws-credits?sc_channel=handout). The creation of the first skill can be done using AWS Free Tier. Once the skill is published, developers may apply to receive $100 AWS promotional credit that is renewed on a monthly basis.
 
-# How do users communicate with Alexa?
+# How do I communicate with Alexa?
 * Alexa Phone App for [Android](https://play.google.com/store/apps/details?id=com.amazon.dee.app&hl=en_CA) and [iPhone](https://itunes.apple.com/ca/app/amazon-alexa/id944011620?mt=8)
 * Alexa on Windows 10 via Cortana
   * [Microsoft Build: Cortana + Alexa Demo](https://www.youtube.com/watch?v=KxwjnuhNVIY) video, 2018
@@ -14,3 +14,6 @@
   * [Amazon Echo review - A conversation with Alexa](https://www.youtube.com/watch?v=divfyJ2eKfw) video, 2016
 * Alexa Echo Show
   * [Amazon Echo Show Review: Is This Thing Worth it?](https://www.youtube.com/watch?v=M2Qnd8zUllY) video, 2017
+
+# Any Alexa tips?
+* [5 Amazon Echo tips for new users (CNET How To)](https://www.youtube.com/watch?v=hfWLkw94pbQ)
