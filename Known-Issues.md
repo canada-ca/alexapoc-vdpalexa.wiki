@@ -1,4 +1,18 @@
 # Known Issues
+## Proxy Settings for Node.js npm and Git
+### Reset the Proxy Settings for Node.js npm
+It's is possible that you already had Node.js installed and configured to work with your workplace proxy server. To disable the proxy server run the following commands in the command prompt:
+```
+npm config rm proxy
+npm config rm https-proxy
+```
+### Reset the Proxy Settings for Git
+It's is possible that you already had git installed and configured to work with a proxy server. To disable the proxy server run the following commands in the command prompt:
+```
+git config --global --unset http.proxy
+git config --global --unset https.proxy
+```
+
 ## AWS Lambda Defaults Node.js to 6.10 instead of 8.10
 Several code sample are built to work with Node.js 8.10. However, when deploying a skill for the first time, it is possible that the Lambda gets set to 6.10. Follow these steps to set the Lambda Node.js version to 8.10.
 * Clone a GitHub repo
