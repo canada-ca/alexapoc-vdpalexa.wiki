@@ -51,24 +51,4 @@ Advanced courses if interested - _not required for the Alexa POC_
 * [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
 
 ## Known Issues
-### Lambda Node.js Defaults to 6.10 Instead of 8.10
-Several code sample are built to work with Node.js 8.10. However, when deploying a skill for the first time, it is possible that the Lambda gets set to 6.10. Follow these steps to set the Lambda Node.js version to 8.10.
-* Clone a GitHub repo
-* Open VSCode
-* In the Terminal window, type "ask deploy"
-* Visit your Alexa developer console
-* Click on the Build tab and take note of the invocation name
-* Click on the Test tab and enable testing
-* Type the invocation name in the chat box
-* This is where Alexa might say that there was a problem with the request skill's response
-  * The JSON Output may be null or
-  * The JSON Output message is very short
-  * See the screenshot of the failed test
-* This is where you need to change the Node.js version for your Lambda from 6.10 to 8.10
-  * Navigate to your Lambdas in your AWS console
-  * Locate your Lambda of your Alexa Skills
-  * In the Function Code section, change the Runtime from Node.js 6.10 to 8.10
-  * Click on Save at the top right of your screen
-* Go back to your Test tab in your Alexa Developer Console
-* Type the invocation name one more time
-  * You should see your skill come alive
+Please refer to the [[Known Issues]] page for possible problems that you could facing during the training.
