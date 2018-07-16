@@ -12,6 +12,7 @@
 * [[Maintain]]
 * [[Resources]]
 * [[Known Issues]]
+* [[Lessons Learned]]
 
 ## Contenu en français
 * [[Présentations|Introduction]] (en anglais)
@@ -25,3 +26,4 @@
 * [[Maintenance|Maintain]] (en anglais)
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
+* [[Leçons tirées|Lessons Learned]]
