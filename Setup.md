@@ -15,4 +15,4 @@ _It is recommend to use the same email address for all accounts_
 * Install [Amazon Skills Kit Command Line Interface](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) (ASK CLI)
 
 ## Instructional Videos
-* [Getting Started](https://skilltemplates.com/docs/getting-started/) from Dabble Lab
+* [Getting Started](https://skilltemplates.com/docs/getting-started/) from Dabble Lab. This will show you how to setup your computer and configure the different accounts accordingly.
