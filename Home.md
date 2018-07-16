@@ -4,6 +4,7 @@
 * [[Introduction]]
 * [[Setup]]
 * [[Training]]
+* [[Design]]
 * [[Resources]]
 * [[Known Issues]]
 
@@ -11,6 +12,7 @@
 * [[Présentations|Introduction]] (en anglais)
 * [[Installations|Setup]] (en anglais)
 * [[Matériel d'apprentissage|Training]] (en anglais)
+* [[Conception|Design]] (en anglais)
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
 
