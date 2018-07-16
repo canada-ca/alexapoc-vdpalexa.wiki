@@ -11,7 +11,7 @@
 
 # How do I communicate with Alexa?
 * Alexa Phone App for [Android](https://play.google.com/store/apps/details?id=com.amazon.dee.app&hl=en_CA) and [iPhone](https://itunes.apple.com/ca/app/amazon-alexa/id944011620?mt=8)
-* Alexa on Windows 10 via Cortana
+* Alexa on Windows 10 via Cortana _"Cortana, open Alexa"_
   * [Microsoft Build: Cortana + Alexa Demo](https://www.youtube.com/watch?v=KxwjnuhNVIY) video, 2018
 * Alexa Echo
   * [Amazon Echo review - A conversation with Alexa](https://www.youtube.com/watch?v=divfyJ2eKfw) video, 2016
