@@ -16,7 +16,7 @@
 * [[Présentations|Introduction]] (en anglais)
 * [[Idéation|Ideation]] (en anglais)
 * [[Installations|Setup]] (en anglais)
-* [[Matériel d'apprentissage|Traininh]] (en anglais)
+* [[Matériel d'apprentissage|Training]] (en anglais)
 * [[Conception|Design]] (en anglais)
 * [[Implémentation|Implement]] (en anglais)
 * [[Vérification|Test]] (en anglais)
