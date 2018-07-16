@@ -9,3 +9,4 @@
 ## Customize the Voice and Add Sounds
 * [Building Alexa Skills from Scratch - ASK Sound Library [Episode 8]](https://www.youtube.com/watch?v=lt0_jcXQpkI&index=7&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 * [Building Alexa Skills from Scratch - Adding Our Backend Part 3 [Episode 7]](https://www.youtube.com/watch?v=rYFRgdEcd-U&index=8&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
+* [Speech Synthesis Markup Language (SSML) Reference](https://developer.amazon.com/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html)
