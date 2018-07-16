@@ -1,7 +1,24 @@
+# JavaScript 
+JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
+
+## JavaScript Tutorials
+* [JavaScript Guide (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [A re-introduction to JavaScript (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+* [JavaScript portal (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [The Modern JavaScript Tutorial](https://javascript.info/)
+
+## Asynchronous programming and promises
+* [JavaScript Promises for Dummies](https://scotch.io/tutorials/javascript-promises-for-dummies)
+* [Async functions - making promises friendly (Google Developers)](https://developers.google.com/web/fundamentals/primers/async-functions)
+* [JavaScript Promises: an Introduction (Google Developers)](https://developers.google.com/web/fundamentals/primers/promises)
+* [Promises, async/await (The Modern JavaScript Tutorial)](https://javascript.info/async)
+
 # Node.js
 
 ## Node.js Tutorials
 * [Node.js Tutorial](https://www.w3schools.com/nodejs/) from W3 School
+* [Node.js v8.x API](https://nodejs.org/dist/latest-v8.x/docs/api/)
+* [Node.js Guides](https://nodejs.org/en/docs/guides/)
 
 ## Node.js Videos
 * [Node.js Tutorial for Beginners: Learn Node in 1 Hour](https://www.youtube.com/watch?v=TlB_eWDSMt4&feature=youtu.be) on YouTube
