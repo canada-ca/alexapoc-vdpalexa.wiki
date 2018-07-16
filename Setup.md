@@ -16,3 +16,16 @@ _It is recommend to use the same email address for all accounts_
 
 ## Instructional Videos
 * [Getting Started](https://skilltemplates.com/docs/getting-started/) from Dabble Lab. This will show you how to setup your computer and configure the different accounts accordingly.
+
+## Pinned Websites
+This is a list of websites that is worth pinning in your browser. [Google Chrome](https://www.google.com/chrome/) is the recommended browser as it's one of the few that will render [Twinery](http://twinery.org/2/) correctly.
+* https://alexa.amazon.ca
+* https://developer.amazon.com/alexa/console/ask
+* https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions
+* https://console.aws.amazon.com/dynamodb/home?region=us-east-1
+* https://drive.google.com/drive/my-drive
+* https://developer.amazon.com/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html
+* https://forums.developer.amazon.com/spaces/165/index.html
+* https://www.youtube.com/dabblelab
+* https://github.com/alexa
+* http://twinery.org/2/
