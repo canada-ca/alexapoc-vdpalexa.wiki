@@ -48,3 +48,6 @@ To test the audio capabilities of your Alexa Skills (e.g. Briefings), use any of
 * Web-based Solutions
   * [Echoism.io](https://echosim.io/welcome) by iQuarius Media that was mentioned in the following GitHub project [Alexa GitHub - Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game)
 * [Reverb](https://reverb.ai/) by RAIN Labs that was mentioned in the following tutorial video on [Building an Alexa flash briefing manager with Node.js]( https://youtu.be/OqMwmXag7-Q?list=PLQm9P1qjjvxve36zlBLZ8i2_fhMjdgN0r&t=818)
+
+## GitHub Timeouts
+It is possible to lose the connection with GitHub. You will see a [Unicorn!](https://github.com/503.html) when that happens. Stay calm and keep monitoring the situation by visiting the [GitHub Status](https://status.github.com/messages) page.
