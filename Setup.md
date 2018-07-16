@@ -1,6 +1,7 @@
 # Getting Started
 
 ## Account Setup
+_It is recommend to use the same email address for all accounts_
 * Get an [Amazon Developer Account](http://developer.amazon.com/)
 * Get an [Amazon Web Services Account](http://aws.amazon.com/)
 
