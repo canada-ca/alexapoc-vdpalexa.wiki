@@ -9,6 +9,7 @@
 * [[Implement]]
 * [[Test]]
 * [[Publish]]
+* [[Maintain]]
 * [[Resources]]
 * [[Known Issues]]
 
@@ -21,5 +22,6 @@
 * [[Implémentation|Implement]] (en anglais)
 * [[Vérification|Test]] (en anglais)
 * [[Publication|Publish]] (en anglais)
+* [[Maintenance|Maintain]] (en anglais)
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
