@@ -19,5 +19,5 @@
 ## Test Case Templates
 * [Test Case Template](http://softwaretestingfundamentals.com/test-case/)
 
-## Skill Submission Form
-* [Alexa Skill Store Detail](https://developer.amazon.com/docs/devconsole/launch-your-skill.html)
+## Skill Forms
+* [Alexa Skill Store Form](https://developer.amazon.com/docs/devconsole/launch-your-skill.html)
