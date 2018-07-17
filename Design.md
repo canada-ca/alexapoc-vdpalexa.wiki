@@ -12,8 +12,8 @@
 * [User Story Template](https://www.c-sharpcorner.com/article/what-is-user-story-in-agile-scrum/) in Agile Scrum
 
 ## Dialogue Design Templates
-* [Alexa Dialogue Design - Simple](https://www.amazon.com/clouddrive/share/5WMoGXcKHSWWSoRiC3VNFmBnEveQBdPnLZq711Iu3d?ref_=cd_ph_share_link_copy)
-* [Alexa Dialogue Design - Detailed](https://www.amazon.com/clouddrive/share/PLKDyDip6Jv1HK450NTTGzJZJB4QjDyYxTMlQgmWDCQ?ref_=cd_ph_share_link_copy)
+* [Alexa Dialogue Design - Simple](https://www.amazon.com/clouddrive/share/5WMoGXcKHSWWSoRiC3VNFmBnEveQBdPnLZq711Iu3d?ref_=cd_ph_share_link_copy) from [alexa-cookbook tools](https://github.com/alexa/alexa-cookbook/tree/master/tools)
+* [Alexa Dialogue Design - Detailed](https://www.amazon.com/clouddrive/share/PLKDyDip6Jv1HK450NTTGzJZJB4QjDyYxTMlQgmWDCQ?ref_=cd_ph_share_link_copy) from [alexa-cookbook tools](https://github.com/alexa/alexa-cookbook/tree/master/tools)
 * [Twinery.org](https://twinery.org/2/) is an open-source tool for designing interactive nonlinear stories. The output of Twinery can be directly used as-is for the implementation.
 
 ## Test Case Templates
