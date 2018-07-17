@@ -28,4 +28,4 @@
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
 * [[Leçons tirées|Lessons Learned]]
-* [[Dépôts de code des participants (en anglais)]]
+* [[Dépôts de code des participants (en anglais)|Participant code repositories]]
