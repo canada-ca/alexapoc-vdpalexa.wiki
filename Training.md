@@ -63,3 +63,6 @@ Please refer to the [[Known Issues]] page for possible problems related to the d
 
 ## AWS DynamoDB Documentation
 * [DynamoDB Documentation](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
+
+## Node.js Modules for AWS DynamoDB
+* [dynamodb-csv](https://www.npmjs.com/package/dynamodb-csv): Converts back and forth between DynamoDB and CSV formats.
