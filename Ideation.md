@@ -11,4 +11,4 @@
 # Alexa Parody Videos
 * [Amazon Echo Silver Edition (SNL)](https://www.youtube.com/watch?v=eMwz487yG9I)
 * [Alexa Lunchmeat Echo](https://www.youtube.com/watch?v=EBStCs2TOfE)
-* [Alexa Parody Videos on YouTube](https://www.youtube.com/results?search_query=alexa+parody)
+* List of [Alexa Parody Videos on YouTube](https://www.youtube.com/results?search_query=alexa+parody)
