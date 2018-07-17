@@ -10,6 +10,7 @@
 - iam:PutRolePolicy
 - iam:DeleteRolePolicy
 - iam:UpdateAssumeRolePolicy
+- iam:CreatePolicy
 
 ## Resources
 
