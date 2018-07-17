@@ -3,3 +3,6 @@
 * [Alexa test Skill to connect to DynamoDB](https://github.com/thomasgohard/alexa-test-dynamodb)
 * [Script to import the Parks Canada Fees Open Data set into DynamoDB](https://github.com/thomasgohard/parks-canada-fees-importer)
 * [Parks Canada Fees Alexa Skill](https://github.com/thomasgohard/alexa-parks-canada-fees)
+
+## Ainsley Bernard
+* [Script to import the Vehicle Recalls Open Data set into DynamoDB](https://github.com/ainsleybernard/import-vrdb-data)
