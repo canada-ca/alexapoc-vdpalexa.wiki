@@ -2,6 +2,7 @@ On this page you will find tutorials, webinars and sample code to get you starte
 * JavaScript
 * Node.js
 * Amazon Alexa
+* AWS DynamoDB
 
 # JavaScript 
 JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
@@ -55,3 +56,10 @@ Advanced courses if interested - _not required for the Alexa POC_
 
 ## Known Issues
 Please refer to the [[Known Issues]] page for possible problems related to the deployment of code samples where the AWS Lambda defaults to Node.js 6.10 instead of 8.10.
+
+# AWS DynamoDB
+## AWS DynamoDB Videos
+* [AWS re:Invent 2014: From Zero to NoSQL Hero - Amazon DynamoDB Tutorial (BDT203)](https://www.youtube.com/watch?v=tDqLwzQEOmM)
+
+## AWS DynamoDB Documentation
+* [DynamoDB Documentation](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
