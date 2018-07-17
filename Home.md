@@ -13,6 +13,7 @@
 * [[Resources]]
 * [[Known Issues]]
 * [[Lessons Learned]]
+* [[Participant code repositories]]
 
 ## Contenu en français
 * [[Présentations|Introduction]] (en anglais)
@@ -27,3 +28,4 @@
 * [[Ressources]]
 * [[Problèmes connus|Known Issues]] (en anglais)
 * [[Leçons tirées|Lessons Learned]]
+* [[Dépôts de code des participants (en anglais)]]
