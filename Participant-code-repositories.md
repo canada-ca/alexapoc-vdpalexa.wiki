@@ -6,3 +6,6 @@
 
 ## Ainsley Bernard
 * [Script to import the Vehicle Recalls Open Data set into DynamoDB](https://github.com/ainsleybernard/import-vrdb-data)
+
+## Paul Coyte
+* [Lambda script used to upload JSON pushed from Kinesis to Elasticsearch](https://github.com/coyt0001/hcrecalls-lambda-kinesis-to-elasticsearch)
