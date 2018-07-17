@@ -34,6 +34,9 @@ Advanced courses if interested - _not required for the Alexa POC_
 * [Specialization in Server-Side Development with Node.js, Express and MongoDB](https://www.coursera.org/learn/server-side-nodejs) from Coursera
 * [The Complete Node.js Course](https://codewithmosh.com/p/the-complete-node-js-course) from MOSH
 
+## Node.js Packages (aka libraries)
+* Search the [npmjs.com](https://www.npmjs.com/) website for additional JavaScript modules
+
 # Amazon Alexa
 ## Alexa Tutorials
 * Travel Browser [code](https://github.com/robm26/travel-browser) and [webinar](https://www.twitch.tv/videos/283586720)
