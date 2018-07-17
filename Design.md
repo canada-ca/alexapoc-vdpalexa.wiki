@@ -3,8 +3,18 @@
 * [How to Design Voice User Interfaces](https://www.interaction-design.org/literature/article/how-to-design-voice-user-interfaces)
 
 # Design Tools
+
+## Use Case Templates
+* [Simplifed Use Case Template](http://imgus.me/img/) as an image
+* [Detailed Use Case Template](https://www.ibm.com/support/knowledgecenter/SSWSR9_11.4.0/com.ibm.pim.dev.doc/pim_ref_usecasetemp.html?view=embed) from IBM that is ideal for copy and paste
+
+## User Story Templates
+* [User Story Template](https://www.c-sharpcorner.com/article/what-is-user-story-in-agile-scrum/) in Agile Scrum
+
 ## Dialogue Design Templates
 * [Alexa Dialogue Design - Simple](https://www.amazon.com/clouddrive/share/5WMoGXcKHSWWSoRiC3VNFmBnEveQBdPnLZq711Iu3d?ref_=cd_ph_share_link_copy)
 * [Alexa Dialogue Design - Detailed](https://www.amazon.com/clouddrive/share/PLKDyDip6Jv1HK450NTTGzJZJB4QjDyYxTMlQgmWDCQ?ref_=cd_ph_share_link_copy)
-* [Twinery.org](https://twinery.org/2/) is an open-source tool for telling interactive, nonlinear stories
-  ![Twinery.org Screenshot](https://twinery.org/homepage/img/twine1-zoomedin.png)
+* [Twinery.org](https://twinery.org/2/) is an open-source tool for designing interactive nonlinear stories
+
+## Test Case Templates
+* [Test Case Template](http://softwaretestingfundamentals.com/test-case/)
