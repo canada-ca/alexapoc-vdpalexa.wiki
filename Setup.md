@@ -3,6 +3,7 @@ _It is recommend to use the same email address for all accounts_
 * Get an [Amazon Alexa account](https://alexa.amazon.ca/)
 * Get an [Amazon Developer Account](http://developer.amazon.com/) and then sign-in with your Amazon Alexa credentials to link your developer account with your Alexa account. Otherwise, you will not be able to install your Skill on your Alexa device.
   * Then, send an email to janice.yates@tbs-sct.gc.ca to get invited to her Government of Canada account. You'll be able to toggle between your individual account and the group account by clicking on your name tag on the top right corner of the [Amazon Developer Website](http://developer.amazon.com/). This will allow you to work on the same skills as a team.
+  * If you would like to invite someone to your account, simply go to your [Amazon Developer Account](http://developer.amazon.com/), click Settings, click User Permissions, click Add New.
 * Request an [Amazon Web Services Account](https://590012697664.signin.aws.amazon.com/console) by sending an email to thomas.gohard@tbs-sct.gc.ca for the duration of the Alexa proof-of-concept or create your own [Amazon Web Services Account](http://aws.amazon.com/)
 * Get a [GitHub Account](https://github.com/) and send an email to thomas.gohard@tbs-sct.gc.ca to get invited to this repository
 
