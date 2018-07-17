@@ -4,7 +4,7 @@ On this page you will find tutorials, webinars and sample code to get you starte
 * Amazon Alexa
 * AWS DynamoDB
 
-Tip: set the playback speed of videos at 2.0
+Tip: Try watching the videos at 2.0x speed if you can.
 
 # JavaScript 
 JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
