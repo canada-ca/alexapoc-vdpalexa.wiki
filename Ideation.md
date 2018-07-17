@@ -6,3 +6,4 @@
 # What others have done with Alexa?
 * [Alexa Projects shared on hackster.io](https://www.hackster.io/amazon-alexa)
 * [Alexa Hackathons hosted on DEVPOST](https://devpost.com/hackathons?utf8=%E2%9C%93&search=alexa&challenge_type=all&sort_by=Recently+Added), after visiting a Hackathon click on the Submission tab to see the developed projects
+* [How Alexa is changing investment advice](http://www.investmentnews.com/section/video?playerType=Events&eventID=%20env18&bctid=5791554560001&date=20180604), video explaining the difference between Business Intelligence dashboards and user-first dialogue.
