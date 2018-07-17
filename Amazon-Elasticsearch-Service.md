@@ -1,3 +1,16 @@
 # Amazon Elasticsearch Service
 
-*Placeholder*
+## Permissions
+
+**Note**: In order to configure Amazon Elasticsearch Services your account requires the following permissions
+- iam:ListPolicies
+- iam:CreateServiceLinkedRole
+- iam:CreateRole
+- iam:AttachRolePolicy
+- iam:PutRolePolicy
+
+## Resources
+
+* [Loading Streaming Data into Amazon ES from Amazon DynamoDB](https://docs.aws.amazon.com/elasticsearch-service/latest/developerguide/es-aws-integrations.html#es-aws-integrations-dynamodb-es)
+* [Indexing Amazon DynamoDB Content with Amazon Elasticsearch Service Using AWS Lambda
+](https://aws.amazon.com/blogs/compute/indexing-amazon-dynamodb-content-with-amazon-elasticsearch-service-using-aws-lambda/)
