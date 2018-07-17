@@ -2,12 +2,13 @@
 
 ## Permissions
 
-**Note**: In order to configure Amazon Elasticsearch Services your account requires the following permissions
+**Note**: In order to configure Amazon Elasticsearch Services your account may require the following permissions
 - iam:ListPolicies
 - iam:CreateServiceLinkedRole
 - iam:CreateRole
 - iam:AttachRolePolicy
 - iam:PutRolePolicy
+- iam:DeleteRolePolicy
 
 ## Resources
 
