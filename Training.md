@@ -52,6 +52,7 @@ Advanced courses if interested - _not required for the Alexa POC_
 * [Introduction to Alexa](https://www.codecademy.com/learn/learn-alexa) on codecacademy
 
 ## Alexa Code Samples
+* [Amazon Skills Blueprints](https://blueprints.amazon.com/) will help you get started in minutes
 * [Alexa](https://github.com/alexa) on github.com
 * [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
 * [Alexa Projects shared on hackster.io](https://www.hackster.io/amazon-alexa)
