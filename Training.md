@@ -54,6 +54,7 @@ Advanced courses if interested - _not required for the Alexa POC_
 ## Alexa Code Samples
 * [Alexa](https://github.com/alexa) on github.com
 * [Alexa Cookbook](https://github.com/alexa/alexa-cookbook) on github.com
+* [Alexa Projects shared on hackster.io](https://www.hackster.io/amazon-alexa)
 
 ## Known Issues
 Please refer to the [[Known Issues]] page for possible problems related to the deployment of code samples where the AWS Lambda defaults to Node.js 6.10 instead of 8.10.
