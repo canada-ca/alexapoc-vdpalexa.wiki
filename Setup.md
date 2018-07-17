@@ -11,6 +11,7 @@ _It is recommend to use the same email address for all accounts_
 * Install [Git](https://git-scm.com/downloads) and [GitHub Desktop](https://desktop.github.com/)
 * Install [Visual Studio Code](https://code.visualstudio.com/download)
 * Install [Amazon Skills Kit Command Line Interface](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) (ASK CLI). On Windows, use the the [Command Prompt with elevated privileges](https://www.isumsoft.com/it/how-to-open-command-prompt-as-administrator-in-windows-10/) when installing ASK CLI.
+* You may eventually need Amazon Web Services Command Line Interface (AWS CLI). Follow these instructions to [Install](https://docs.aws.amazon.com/cli/latest/userguide/installing.html) and [configure](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html) it.
 
 # Known Issues
 Please refer to the [[Known Issues]] page for possible problems related to the proxy configuration of Node.js npm and Git.
