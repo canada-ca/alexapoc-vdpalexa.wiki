@@ -12,4 +12,4 @@
 * [Lambda script used to upload JSON pushed from Kinesis to Elasticsearch](https://github.com/coyt0001/hcrecalls-lambda-kinesis-to-elasticsearch)
 
 ## Boysie Tupaz
-* [Script to import Canada Child Benefit Payment Dates into DynamoDB](https://github.com/BoysieTupaz/ccb-payment-dates)
+* [Script to import Canada Child Benefit (CCB) payment dates into DynamoDB](https://github.com/BoysieTupaz/ccb-payment-dates)
