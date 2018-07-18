@@ -10,3 +10,6 @@
 ## Paul Coyte
 * [Script for uploading recalls data into DynamoDB](https://github.com/coyt0001/hcrecalls-dynamodb-loader)
 * [Lambda script used to upload JSON pushed from Kinesis to Elasticsearch](https://github.com/coyt0001/hcrecalls-lambda-kinesis-to-elasticsearch)
+
+## Boysie Tupaz
+* [Script to import Canada Child Benefit Payment Dates into DynamoDB](https://github.com/BoysieTupaz/ccb-payment-dates)
