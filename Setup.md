@@ -4,7 +4,7 @@ _It is recommend to use the same email address for all accounts_
 * Get an [Amazon Developer Account](http://developer.amazon.com/) and then sign-in with your Amazon Alexa credentials to link your developer account with your Alexa account. Otherwise, you will not be able to install your Skill on your Alexa device.
   * Then, send an email to janice.yates@tbs-sct.gc.ca to get invited to her Government of Canada account. You'll be able to toggle between your individual account and the group account by clicking on your name tag on the top right corner of the [Amazon Developer Website](http://developer.amazon.com/). This will allow you to work on the same skills as a team.
   * If you would like to invite someone to your account, go to [Amazon Developer Account](http://developer.amazon.com/) -> Settings -> User Permissions -> Add New.
-* Request an [Amazon Web Services Account](https://590012697664.signin.aws.amazon.com/console) by sending an email to thomas.gohard@tbs-sct.gc.ca for the duration of the Alexa proof-of-concept or create your own [Amazon Web Services Account](http://aws.amazon.com/)
+* Request a [TBS Amazon Web Services Account](https://590012697664.signin.aws.amazon.com/console) by sending an email to thomas.gohard@tbs-sct.gc.ca for the duration of the Alexa proof-of-concept or create your own [Amazon Web Services Account](http://aws.amazon.com/)
 * Get a [GitHub Account](https://github.com/) and send an email to thomas.gohard@tbs-sct.gc.ca to get invited to this repository
 
 # Developer Tools
@@ -25,7 +25,10 @@ Please refer to the [[Known Issues]] page for possible problems related to the p
 This is a list of websites that is worth pinning in your browser. [Google Chrome](https://www.google.com/chrome/) is the recommended browser as it's one of the few that will render [Twinery](http://twinery.org/2/) correctly.
 * https://alexa.amazon.ca
 * https://developer.amazon.com/alexa/console/ask
-* https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions
+* AWS Lambda - Corporate Account
+  * https://590012697664.signin.aws.amazon.com/console
+* AWS Lambda - Personal Account
+  * https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions
 * https://console.aws.amazon.com/dynamodb/home?region=us-east-1
 * https://drive.google.com/drive/my-drive
 * https://developer.amazon.com/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html
