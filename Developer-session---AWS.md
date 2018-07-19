@@ -9,13 +9,16 @@ Security
 * AWS is responsible for security **of** the cloud
 * 3rd party compliance and audit of security assurance
 * When in doubt, select encryption checkbox
-* Lambda is provisioned across availability zones   
+* Lambda is provisioned across availability zones
 
 Homework:
-* Check out the whitepapers in the [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
+* Check out the whitepapers in the [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)   
 
 AWS regions supported by Alexa:
 * Tokyo
-* Oregon 
+* Oregon
 * North Virginia
 * Ireland
+
+* [AWS code management services](https://aws.amazon.com/products/developer-tools/)  
+
