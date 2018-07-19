@@ -29,3 +29,4 @@ Tips & links:
 
 * [Government of Canada Security Control Profile for Cloud-based GC Services](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology/cloud-computing/government-canada-security-control-profile-cloud-based-it-services.html), see PBMM
 
+* [Region Table - Amazon AWS](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/)
