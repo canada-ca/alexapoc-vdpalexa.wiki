@@ -9,6 +9,7 @@ Security
 * AWS is responsible for security **of** the cloud
 * 3rd party compliance and audit of security assurance
 * When in doubt, select encryption checkbox
+* Turn on [AWS CloudTrail](https://aws.amazon.com/cloudtrail/)
 * Lambda is provisioned across availability zones
 
 Homework:
