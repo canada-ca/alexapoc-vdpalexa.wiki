@@ -1,4 +1,4 @@
-## Notes:
+## Notes from July 19:
 * AWS infrastructure in Regions
 * Availability zones within each region
 * Availability zones - Geographically separated data centres
