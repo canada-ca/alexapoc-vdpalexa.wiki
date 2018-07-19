@@ -22,4 +22,5 @@ AWS regions supported by Alexa:
 
 Tips:
 * [AWS code management services](https://aws.amazon.com/products/developer-tools/)
+* Use an AWS organization with sub-accounts to set service control policies
 
