@@ -20,10 +20,11 @@ AWS regions supported by Alexa:
 * North Virginia
 * Ireland
 
-Tips:
+Tips & links:
 * [AWS code management services](https://aws.amazon.com/products/developer-tools/)
 * Use an AWS organization with sub-accounts to set service control policies
 
 * Costing estimator: [Amazon Web Services Simple Monthly Calculator](https://calculator.s3.amazonaws.com/index.html)
 
+* [Government of Canada Security Control Profile for Cloud-based GC Services](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology/cloud-computing/government-canada-security-control-profile-cloud-based-it-services.html), see PBMM
 
