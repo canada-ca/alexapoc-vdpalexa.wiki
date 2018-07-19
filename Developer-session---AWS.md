@@ -12,7 +12,7 @@ Security
 * Lambda is provisioned across availability zones
 
 Homework:
-* Check out the whitepapers in the [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)   
+* Check out the whitepapers in the [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
 
 AWS regions supported by Alexa:
 * Tokyo
@@ -20,5 +20,6 @@ AWS regions supported by Alexa:
 * North Virginia
 * Ireland
 
-* [AWS code management services](https://aws.amazon.com/products/developer-tools/)  
+Tips:
+* [AWS code management services](https://aws.amazon.com/products/developer-tools/)
 
