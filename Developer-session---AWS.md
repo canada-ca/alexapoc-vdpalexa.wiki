@@ -9,3 +9,5 @@ Security
 * AWS is responsible for security **of** the cloud
 * 3rd party compliance and audit of security assurance
 * When in doubt, select encryption checkbox
+* Lambda is provisioned across availability zones
+
