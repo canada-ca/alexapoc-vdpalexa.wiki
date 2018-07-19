@@ -7,3 +7,4 @@
 Security
 * Customers are responsible for security **in** the cloud
 * AWS is responsible for security **of** the cloud
+* 3rd party compliance and audit of security assurance
