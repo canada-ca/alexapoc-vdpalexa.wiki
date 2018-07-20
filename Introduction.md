@@ -8,7 +8,7 @@
 
 # Is Alexa Skills and AWS Free?
 Yes. The creation of the first skill can be done using AWS Free Tier. Once the skill is published, developers may apply to receive $100 AWS promotional credit that is renewed on a monthly basis.
-* [Save Money with AWS Promotional Credits for Alexa](https://developer.amazon.com/alexa-skills-kit/alexa-aws-credits?sc_channel=handout)
+* [Save Money with AWS Promotional Credits for Alexa](https://developer.amazon.com/alexa-skills-kit/alexa-aws-credits?sc_channel=handout), application form for $100 AWS promotional credit
 
 # How do I communicate with Alexa?
 * Alexa Phone App for [Android](https://play.google.com/store/apps/details?id=com.amazon.dee.app&hl=en_CA) and [iPhone](https://itunes.apple.com/ca/app/amazon-alexa/id944011620?mt=8)
