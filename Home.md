@@ -7,7 +7,7 @@
 * [[Training]]
   * [[Developer session on AWS]]
 * [[Design]]
-* [[Implement]]
+* [[Build]]
 * [[Test]]
 * [[Publish]]
 * [[Maintain]]
