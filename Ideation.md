@@ -1,3 +1,7 @@
+# Why use voice assistants?
+* [Adjusting your SEO Strategy for voice search](https://sacdm.com/adjusting-seo-strategy-voice-search/)
+![Primary Reasons for Using Voice, USA, 2016, KPCB](https://sacdm.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-13-at-12.48.03-PM.png)
+
 # What can I do with Alexa?
 * [Amazon Echo: 10 best things you can do with it](https://www.youtube.com/watch?v=5DBZori89s0) video, 2017
 * [Amazon now lets you create Alexa skills without a single line of code](https://thenextweb.com/gadgets/2018/04/20/amazon-now-lets-you-create-alexa-skills-without-a-single-line-of-code/) from The Next Web
@@ -14,7 +18,3 @@
 ## Comedy
 * [Amazon Echo Silver Edition (SNL)](https://www.youtube.com/watch?v=eMwz487yG9I) video, 2017
 * [Alexa #lunchmeat Echo](https://www.youtube.com/watch?v=EBStCs2TOfE) video, 2018
-
-# Why use voice assistants?
-* [Adjusting your SEO Strategy for voice search](https://sacdm.com/adjusting-seo-strategy-voice-search/)
-![Primary Reasons for Using Voice, USA, 2016, KPCB](https://sacdm.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-13-at-12.48.03-PM.png)
