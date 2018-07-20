@@ -4,6 +4,7 @@
 * [Guide: How Building for Voice Differs from Building for the Screen](http://dev.amazonappservices.com/vuivsgui_guide_download_page.html) downloadable document from Amazon Alexa
 * [Voice Design 101: An Introduction](https://register.gotowebinar.com/register/3527246882938534147) video from Amazon Alexa
 * [How to Design Voice User Interfaces](https://www.interaction-design.org/literature/article/how-to-design-voice-user-interfaces) article, 2018
+* [Adventures in conversational interface: designing for the Amazon Echo](https://medium.com/cbc-digital-labs/adventures-in-conversational-interface-designing-for-the-amazon-echo-be15d792ae49), CBC/Radio-Canada blog post, 2017
 
 # Designing your first skill
 * [Building Alexa Skills from Scratch - Start With the Script [Episode 3]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
