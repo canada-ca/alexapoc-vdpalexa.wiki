@@ -1,6 +1,6 @@
 # Building your first Alexa Skill
 ## Building the Voice Interface
-* [Building Alexa Skills from Scratch - From Script to VUI [Episode 4]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
+
 
 ## Building the Back-end Business Logic
 * [Building Alexa Skills from Scratch - Adding Our Backend Part 1 [Episode 5]](https://www.youtube.com/watch?v=Vi3oGj1k0W0&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp&index=5) video, 2018
