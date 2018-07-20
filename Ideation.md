@@ -1,4 +1,5 @@
 # Why voice assistants? and where do we use them?
+* [How Conversational User Interfaces Will Change Our Lives](https://theblog.adobe.com/how-conversational-user-interfaces-will-change-our-lives/) Adobe blog post, 2017
 * [Adjusting your SEO Strategy for voice search](https://sacdm.com/adjusting-seo-strategy-voice-search/)
 ![Primary Reasons for Using Voice, USA, 2016, KPCB](https://sacdm.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-13-at-12.48.03-PM.png)
 
