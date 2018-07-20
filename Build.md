@@ -2,7 +2,7 @@
 ## Building the Voice Interface
 ### Code-First Approach using ASK CLI
 * [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
-* [[Build Hello World! on Windows]]
+* [[Build Hello World!]]
 
 ## Building the Back-end Business Logic
 * [Building Alexa Skills from Scratch - Adding Our Backend Part 1 [Episode 5]](https://www.youtube.com/watch?v=Vi3oGj1k0W0&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp&index=5) video, 2018
