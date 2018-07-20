@@ -1,4 +1,5 @@
-Create a new project using ASK CLI
+# Create a new project using ASK CLI 
+## Instructions for Windows
 ```batch
 REM Windows Key + R
 cmd
@@ -16,7 +17,7 @@ REM run the next command to deploy your code in Alexa Skills
 ask deploy
 ```
 
-Explore the project
+# Explore the project
 * skill.json
   * publishingInformation corresponds to the Distribution tab in the developer.amazon.com website
   * rename the en-US and to en-CA, or add a duplicate in en-CA to support both locales (en-US and en-CA)
@@ -37,7 +38,7 @@ Explore the project
   * index.js holds your business logic
   * Go over the .speak, .reprompt, getresponse
 
-Intents and Slots
+# Intents and Slots
 * Slot types: default from Amazon such as the one listed slottype-reference.html
   * Date
   * PhoneNumber: for US only
@@ -50,7 +51,7 @@ Intents and Slots
   * From the code and then ask deploy
   * From the developer portal and then ask clone
 
-Debugging
+# Debugging
 * Output messages using console.log() and CloudWatch
   * Start, message, end, report
 * Live testing is supported with 3rd party tools but out-of-scope for the PoC
