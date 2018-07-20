@@ -32,7 +32,7 @@
 * [Alexa Hackathons hosted on DEVPOST](https://devpost.com/hackathons?utf8=%E2%9C%93&search=alexa&challenge_type=all&sort_by=Recently+Added), after visiting a Hackathon click on the Submission tab to see the developed projects
 
 # In-App Purchases
-_This topic is out-of-scope for this proof-of-concept (PoC). However, this section has been kept here in the ideation section in case this may be of use for future Alexa Skills PoCs._
+_This topic is out-of-scope for this proof-of-concept (PoC). However, this section has been kept in case this may be of use for future Alexa Skills PoCs._
 
 * [In-Skill Purchasing](https://developer.amazon.com/docs/in-skill-purchase/isp-overview.html), Amazon Alexa documentation
 
