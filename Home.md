@@ -12,6 +12,7 @@
 * [[Publish]]
 * [[Marketing]]
 * [[Maintain]]
+* [[Profit]]
 * [[Resources]]
 * [[Known Issues]]
 * [[Lessons Learned]]
