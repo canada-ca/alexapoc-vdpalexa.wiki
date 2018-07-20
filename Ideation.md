@@ -12,8 +12,7 @@
 * [Alexa for Investment Advisors](http://www.investmentnews.com/section/video?playerType=Events&eventID=%20env18&bctid=5791554560001&date=20180604) video, 2018
 
 ## Comedy and Entertainment
-* [Amazon Echo Silver Edition (SNL)](https://www.youtube.com/watch?v=eMwz487yG9I) video, 2017
-* [Alexa #lunchmeat Echo](https://www.youtube.com/watch?v=EBStCs2TOfE) video, 2018
+* [Uh-huh feature](https://www.amazon.com/Andrea-Muttoni-Uh-huh-feature/dp/B071VRJ8RY) skill inspired by [Amazon Echo Silver Edition (SNL)](https://www.youtube.com/watch?v=eMwz487yG9I) video, 2017
 
 ## Games
 * [25 fun games you can play with Alexa](https://www.cnet.com/how-to/amazon-echo-fun-games-you-can-play/) c|net article, 2018
