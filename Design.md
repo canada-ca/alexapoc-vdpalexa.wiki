@@ -13,10 +13,19 @@
 * [Building Alexa Skills from Scratch - Start With the Script [Episode 3]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 * [Building Alexa Skills from Scratch - From Script to VUI [Episode 4]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 
-# Design Tools 
+# Design Tools
+## Free Design Tools
 * [Amazon Storywriter](https://storywriter.amazon.com/) free document editor web app
 * [VoiceX](https://anilkk.github.io/voicex/) free text-to-speech web app
 * [Twinery.org Web App](https://twinery.org/2) or [Desktop App](https://twinery.org/) free and highly recommended for Alexa Skills with elaborate decision trees
+
+## Commercial Tools
+|Design Tool|Free|Conversation|Flowchart|Deploy|Analytics|
+|---|:---:|:---:|:---:|:---:|:---:|
+|[Draw.io](https://www.draw.io/)|Free|No|Yes|No|No|
+|[Botsociety](https://botsociety.io/)|Freemium|Yes|Yes|No|No|
+|[BotMock for Amazon Alexa](https://botmock.com/prototyping-for-amazon-alexa/)|Freemium|Yes|Yes|No|No|
+|[Storyline](https://getstoryline.com/)|Freemium|Yes|Yes|Yes|Yes|
 
 # Design Templates and Forms
 ## Use Case Templates
