@@ -13,8 +13,12 @@
 * [Building Alexa Skills from Scratch - Start With the Script [Episode 3]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 * [Building Alexa Skills from Scratch - From Script to VUI [Episode 4]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 
-# Design Tools (templates and forms)
+# Design Tools 
+* [Amazon Storywriter](https://storywriter.amazon.com/) free document editor web app
+* [VoiceX](https://anilkk.github.io/voicex/) free text-to-speech web app
+* [Twinery.org Web App](https://twinery.org/2) or [Desktop App](https://twinery.org/) free and highly recommended for Alexa Skills with elaborate decision trees
 
+# Design Templates and Forms
 ## Use Case Templates
 * [Simplifed Use Case Template](http://imgus.me/img/) as an image
 * [Detailed Use Case Template](https://www.ibm.com/support/knowledgecenter/SSWSR9_11.4.0/com.ibm.pim.dev.doc/pim_ref_usecasetemp.html?view=embed) from IBM that is ideal for copy and paste
