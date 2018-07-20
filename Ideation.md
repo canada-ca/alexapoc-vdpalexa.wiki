@@ -6,7 +6,7 @@
 ## Healthcare
 * [New voice activation device 'a game changer' for spinal patients](https://www.9news.com.au/national/2018/05/08/20/58/voice-activation-device-hospital-spinal-patients) video, 2018
 
-## Businesses
+## Business Intelligence
 * [Alexa for Investment Advisors](http://www.investmentnews.com/section/video?playerType=Events&eventID=%20env18&bctid=5791554560001&date=20180604) video, 2018
 
 ## Hackathons
