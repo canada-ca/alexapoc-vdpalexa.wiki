@@ -4,7 +4,8 @@
 * [The New Alexa Skills Kit Developer Console Is Now Generally Available](https://developer.amazon.com/blogs/alexa/post/8914b24e-8546-4775-858c-becd800a3c2f/the-new-alexa-skills-kit-developer-console-is-now-generally-available) Amazon Alexa blog post, 2018
 ### Code-First Approach using ASK CLI
 * [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
-* [[Build Hello World!]]
+* [Quick Start Alexa Skills Kit Command Line Interface (ASK CLI)](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) ASK-CLI Documentation
+* [[Build Hello World!]] training exercise
 
 ## Building the Back-end Business Logic
 * [Building Alexa Skills from Scratch - Adding Our Backend Part 1 [Episode 5]](https://www.youtube.com/watch?v=Vi3oGj1k0W0&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp&index=5) video, 2018
