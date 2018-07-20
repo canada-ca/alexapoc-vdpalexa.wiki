@@ -5,7 +5,7 @@
 * [[Ideation]]
 * [[Setup]]
 * [[Training]]
-  * [[Developer session with AWS|Developer session   AWS]]
+  * [[Developer session on AWS]]
 * [[Design]]
 * [[Implement]]
 * [[Test]]
