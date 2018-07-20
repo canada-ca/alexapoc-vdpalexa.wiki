@@ -5,19 +5,28 @@
 ![Primary Reasons for Using Voice, USA, 2016, KPCB](https://sacdm.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-13-at-12.48.03-PM.png)
 
 # Alexa Skills Use Cases
-## Healthcare
+## Accessibility and Healthcare
 * [New voice activation device 'a game changer' for spinal patients](https://www.9news.com.au/national/2018/05/08/20/58/voice-activation-device-hospital-spinal-patients) video, 2018
 
-## Business Intelligence
+## Business Intelligence and Productivity
 * [Alexa for Investment Advisors](http://www.investmentnews.com/section/video?playerType=Events&eventID=%20env18&bctid=5791554560001&date=20180604) video, 2018
 
-## Comedy
+## Comedy and Entertainment
 * [Amazon Echo Silver Edition (SNL)](https://www.youtube.com/watch?v=eMwz487yG9I) video, 2017
 * [Alexa #lunchmeat Echo](https://www.youtube.com/watch?v=EBStCs2TOfE) video, 2018
 
-## Other Ideas
+## Games
+* [25 fun games you can play with Alexa](https://www.cnet.com/how-to/amazon-echo-fun-games-you-can-play/) c|net article, 2018
+
+## Everyday Tasks
 * [Amazon Echo: 10 best things you can do with it](https://www.youtube.com/watch?v=5DBZori89s0) video, 2017
-* [Amazon Skills Blueprints](https://blueprints.amazon.com/), list of common templates
+
+## More Ideas
+* [Amazon Skills Blueprints](https://blueprints.amazon.com/), list of common templates grouped by topic
+  * Fun & Games
+  * Learning & Knowledge
+  * At Home
+  * Storyteller
 
 ## Hackathons
 * [Alexa Projects shared on hackster.io](https://www.hackster.io/amazon-alexa)
