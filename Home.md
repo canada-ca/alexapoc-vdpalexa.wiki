@@ -10,6 +10,7 @@
 * [[Build]]
 * [[Test]]
 * [[Publish]]
+* [[Marketing]]
 * [[Maintain]]
 * [[Resources]]
 * [[Known Issues]]
