@@ -1,12 +1,14 @@
 # Building your first Alexa Skill
 ## Building the Voice Interface
+
 ### Design-First Approach using the Developer Console
 * [The New Alexa Skills Kit Developer Console Is Now Generally Available](https://developer.amazon.com/blogs/alexa/post/8914b24e-8546-4775-858c-becd800a3c2f/the-new-alexa-skills-kit-developer-console-is-now-generally-available) Amazon Alexa blog post, 2018
+
 ### Code-First Approach using ASK CLI
 * [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
 * [Quick Start Alexa Skills Kit Command Line Interface (ASK CLI)](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) ASK-CLI Documentation
-* [[Build Hello World!]] training exercise
 * [ASK Software Development Kits](https://github.com/alexa?utf8=%E2%9C%93&q=alexa-skills-kit-sdk-for) source code posted on GitHub
+
 ### Internationalization
 * [Develop Skills in Multiple Languages](https://developer.amazon.com/docs/custom-skills/develop-skills-in-multiple-languages.html) Amazon Alexa documentation
 * Known Issues: Please refer to the [[Known Issues]] page for possible problems related to English-US vs. English-CA.
