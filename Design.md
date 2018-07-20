@@ -14,17 +14,19 @@
 * [Building Alexa Skills from Scratch - From Script to VUI [Episode 4]](https://www.youtube.com/watch?v=CgvtzFSISn0&index=3&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 
 # Design Tools
-## Free Design Tools
-* [Amazon Storywriter](https://storywriter.amazon.com/) free document editor web app
-* [VoiceX](https://anilkk.github.io/voicex/) free text-to-speech web app
-* [Twinery.org Web App](https://twinery.org/2) or [Desktop App](https://twinery.org/) free and highly recommended for Alexa Skills with elaborate decision trees
+There are several design tools to help design and even deploy Alexa Skills. Some are free while others follow the Freemium pricing model.
 
-## Commercial Tools
+For this Proof-of-Concept, we will concentrate our efforts on using [Amazon Storywriter](https://storywriter.amazon.com/) for simple conversations and [Twinery.org Web App](https://twinery.org/2) for more complex conversations that look like [decision trees](https://en.wikipedia.org/wiki/Decision_tree).
+
 |Design Tool|Free|Conversation|Flowchart|Deploy|Analytics|
 |---|:---:|:---:|:---:|:---:|:---:|
+|[Amazon Storywriter](https://storywriter.amazon.com/)|Free|Yes|No|No|No|
+|[VoiceX](https://anilkk.github.io/voicex/)|Free|Yes|No|No|No|
+|[Twinery.org Web App](https://twinery.org/2)|Free|Yes|Yes|No|No|
+|[Twinery.org for Desktop](https://twinery.org/)|Free|Yes|Yes|No|No|
 |[Draw.io](https://www.draw.io/)|Free|No|Yes|No|No|
 |[Botsociety](https://botsociety.io/)|Freemium|Yes|Yes|No|No|
-|[BotMock for Amazon Alexa](https://botmock.com/prototyping-for-amazon-alexa/)|Freemium|Yes|Yes|No|No|
+|[BotMock](https://botmock.com/prototyping-for-amazon-alexa/)|Freemium|Yes|Yes|No|No|
 |[Storyline](https://getstoryline.com/)|Freemium|Yes|Yes|Yes|Yes|
 
 # Design Templates and Forms
