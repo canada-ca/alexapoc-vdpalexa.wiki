@@ -5,6 +5,7 @@
 * [[Ideation]]
 * [[Setup]]
 * [[Training]]
+  * [[Build Hello World!]]
   * [[Developer session on AWS]]
 * [[Design]]
 * [[Build]]
