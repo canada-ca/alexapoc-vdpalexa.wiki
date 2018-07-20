@@ -14,3 +14,7 @@
 ## Comedy
 * [Amazon Echo Silver Edition (SNL)](https://www.youtube.com/watch?v=eMwz487yG9I) video, 2017
 * [Alexa #lunchmeat Echo](https://www.youtube.com/watch?v=EBStCs2TOfE) video, 2018
+
+# Why use voice assistants?
+* [Adjusting your SEO Strategy for voice search](https://sacdm.com/adjusting-seo-strategy-voice-search/)
+![Primary Reasons for Using Voice, USA, 2016, KPCB](https://sacdm.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-13-at-12.48.03-PM.png)
