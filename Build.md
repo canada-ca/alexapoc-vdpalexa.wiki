@@ -27,12 +27,17 @@
 * [Speech Synthesis Markup Language (SSML) Reference](https://developer.amazon.com/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html)
 
 # Building Conversations
+
 ## Alexa's Dialog Interface
 * [Enable Multi-Turn Dialog with Decision Tree Sample Skill](https://developer.amazon.com/blogs/alexa/post/5b0efd02-0ed0-42d5-b922-5ee594d30a38/new-alexa-skills-kit-template-build-an-alexa-decision-tree-skill) Amazon Alexa blog post, 2018
 * [Dialog Interface Reference](https://developer.amazon.com/docs/custom-skills/dialog-interface-reference.html) documentation
+
 ## Multiple Choice Dialog
 * [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
+
 ## Capturing User Choices
+### AMAZON.LITERAL (replaced with AMAZON.SearchQuery)
+* [Why a Custom Slot is the Literal Solution](https://developer.amazon.com/blogs/alexa/post/Tx3IHSFQSUF3RQP/why-a-custom-slot-is-the-literal-solution) Amazon Alexa blog post, 2018
 * [Tips and gotchas using Alexa custom slots](https://medium.com/voiceflow/tips-and-gotchas-using-alexa-custom-slots-b88f97f26b06) blog post that explains the use of [AMAZON.LITERAL](https://developer.amazon.com/docs/custom-skills/literal-slot-type-reference.html), 2017
 * [Review the Intent History for a Custom Skill](https://developer.amazon.com/docs/custom-skills/review-intent-history-devconsole.html) documentation that can help in the design of better conversations
 
