@@ -7,6 +7,7 @@
 * [[Training]]
   * [[Build Hello World!]]
   * [[Developer session on AWS]]
+  * [[DynamoDB Tutorial]]
 * [[Design]]
 * [[Build]]
 * [[Test]]
