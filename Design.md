@@ -33,10 +33,10 @@ There are also cross-assistant frameworks that allow you to simultaneously targe
 
 |Design Tool|Free|Conversation|Flowchart|Deploy|Analytics|GUI|CLI|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|[Jovo](https://www.jovo.tech/)|Freemium|No|No|Yes|No|No|Yes|
-|[Google Dialogflow](https://dialogflow.com/)|Freemium|No|No|?|?|Yes|?|
-|[Adobe Sayspring](https://www.sayspring.com/)|Freemium|Yes|?|?|?|Yes|No|
-|[Baidu KITT.AI ChatFlow](https://login.kitt.ai/)|Freemium|No|Yes|?|?|Yes|No|
+|[Jovo](https://www.jovo.tech/) ([Video](https://www.youtube.com/watch?v=8IQfhX2WJ_I&list=PLQm9P1qjjvxve36zlBLZ8i2_fhMjdgN0r&index=25))|Freemium|No|No|Yes|No|No|Yes|
+|[Google Dialogflow](https://dialogflow.com/) ([Video](https://www.youtube.com/watch?v=ADD-rvsS5z4))|Freemium|No|No|?|?|Yes|?|
+|[Adobe Sayspring](https://www.sayspring.com/) ([Video](https://www.youtube.com/watch?v=6SQBbdFmW3o&index=29&list=PLQm9P1qjjvxve36zlBLZ8i2_fhMjdgN0r))|Freemium|Yes|?|?|?|Yes|No|
+|[Baidu KITT.AI ChatFlow](https://login.kitt.ai/) ([Docs](http://docs.kitt.ai/chatflow/alexa_advanced.html))|Freemium|No|Yes|?|?|Yes|No|
 
 # Design Templates and Forms
 ## Use Case Templates
