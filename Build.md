@@ -33,7 +33,7 @@
 ## Multiple Choice Dialog
 * [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
 ## Capturing User Choices
-* [Tips and gotchas using Alexa custom slots](https://medium.com/voiceflow/tips-and-gotchas-using-alexa-custom-slots-b88f97f26b06) blog post that explains the use of AMAZON.LITERAL, 2017
+* [Tips and gotchas using Alexa custom slots](https://medium.com/voiceflow/tips-and-gotchas-using-alexa-custom-slots-b88f97f26b06) blog post that explains the use of [AMAZON.LITERAL](https://developer.amazon.com/docs/custom-skills/literal-slot-type-reference.html), 2017
 * [Review the Intent History for a Custom Skill](https://developer.amazon.com/docs/custom-skills/review-intent-history-devconsole.html) documentation that can help in the design of better conversations
 
 # API References
