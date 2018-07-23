@@ -32,6 +32,8 @@
 * [Dialog Interface Reference](https://developer.amazon.com/docs/custom-skills/dialog-interface-reference.html) documentation
 ## Multiple Choice Dialog
 * [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
+## Capturing User Choices
+* [Tips and gotchas using Alexa custom slots](https://medium.com/voiceflow/tips-and-gotchas-using-alexa-custom-slots-b88f97f26b06) blog post that explains the use of AMAZON.LITERAL, 2017
 
 # API References
 * [alexa-sdk](https://www.npmjs.com/package/alexa-sdk)
