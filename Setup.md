@@ -15,6 +15,7 @@ _It is recommend to use the same email address for all accounts_
 * Install [Visual Studio Code](https://code.visualstudio.com/download)
 * Install [Amazon Skills Kit Command Line Interface](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) (ASK CLI). On Windows, use the the [Command Prompt with elevated privileges](https://www.isumsoft.com/it/how-to-open-command-prompt-as-administrator-in-windows-10/) when installing ASK CLI.
 * You'll eventually need Amazon Web Services Command Line Interface (AWS CLI). Follow these instructions to [install](https://docs.aws.amazon.com/cli/latest/userguide/installing.html) and [configure](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html) it.
+* _(Optional)_ Install the Amazon Alexa app on your [Android](https://play.google.com/store/apps/details?id=com.amazon.dee.app) or your [iPhone](https://itunes.apple.com/ca/app/amazon-alexa/id944011620?mt=8)
 
 ## Known Issues
 Please refer to the [[Known Issues]] page for possible problems related to the proxy configuration of Node.js npm and Git.
