@@ -50,3 +50,4 @@ _No longer recommended. Please use the more recent AMAZON.SearchQuery._
 
 # API References
 * [alexa-sdk](https://www.npmjs.com/package/alexa-sdk)
+* [alexa skill manifest](developer.amazon.com/docs/smapi/skill-manifest.html)
