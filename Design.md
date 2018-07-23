@@ -29,7 +29,7 @@ For this Proof-of-Concept, we will concentrate our efforts on using [Amazon Stor
 |[BotMock](https://botmock.com/prototyping-for-amazon-alexa/)|Freemium|Yes|Yes|No|No|
 |[Storyline](https://getstoryline.com/)|Freemium|Yes|Yes|Yes|Yes|
 
-There are also cross-assistant frameworks that allows your code to work on Amazon Alexa, Google Assistant, Microsoft Cortana and many of bot capable apps (i.e. Facebook Messenger, Slack, Skype, Kik, LINE, Twilio, Twitter, Viber).
+There are also cross-assistant frameworks that allow your code to work on Amazon Alexa, Google Assistant, Microsoft Cortana and many bot-capable apps (i.e. Facebook Messenger, Slack, Skype, Kik, LINE, Twilio, Twitter, Viber).
 
 |Design Tool|Free|Conversation|Flowchart|Deploy|Analytics|GUI|CLI|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
