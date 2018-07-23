@@ -34,9 +34,9 @@ There are also cross-assistant frameworks that allow your code to work on Amazon
 |Design Tool|Free|Conversation|Flowchart|Deploy|Analytics|GUI|CLI|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[Jovo](https://www.jovo.tech/)|Freemium|No|No|Yes|No|No|Yes|
-|[Google Dialogflow](https://dialogflow.com/)|Freemium|No|No|Yes|No|Yes|No|
-|[Adobe Sayspring](https://www.sayspring.com/)|Freemium|Yes|No|No|No|Yes|No|
-|[Baidu KITT.AI ChatFlow](https://login.kitt.ai/#/?from=chatflow)|Freemium|No|Yes|No|No|Yes|No|
+|[Google Dialogflow](https://dialogflow.com/)|Freemium|No|No|?|?|Yes|?|
+|[Adobe Sayspring](https://www.sayspring.com/)|Freemium|Yes|?|?|?|Yes|No|
+|[Baidu KITT.AI ChatFlow](https://login.kitt.ai/)|Freemium|No|Yes|?|?|Yes|No|
 
 # Design Templates and Forms
 ## Use Case Templates
