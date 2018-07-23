@@ -3,8 +3,6 @@
 
 ### Design-First Approach using the Developer Console
 * [The New Alexa Skills Kit Developer Console Is Now Generally Available](https://developer.amazon.com/blogs/alexa/post/8914b24e-8546-4775-858c-becd800a3c2f/the-new-alexa-skills-kit-developer-console-is-now-generally-available) Amazon Alexa blog post, 2018
-* [Enable Multi-Turn Dialog with Decision Tree Sample Skill](https://developer.amazon.com/blogs/alexa/post/5b0efd02-0ed0-42d5-b922-5ee594d30a38/new-alexa-skills-kit-template-build-an-alexa-decision-tree-skill) Amazon Alexa blog post, 2018
-* [Dialog Interface Reference](https://developer.amazon.com/docs/custom-skills/dialog-interface-reference.html) documentation
 
 ### Code-First Approach using ASK CLI
 * [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
@@ -27,6 +25,13 @@
 * [Building Alexa Skills from Scratch - ASK Sound Library [Episode 8]](https://www.youtube.com/watch?v=lt0_jcXQpkI&index=7&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 * [Building Alexa Skills from Scratch - Adding Our Backend Part 3 [Episode 7]](https://www.youtube.com/watch?v=rYFRgdEcd-U&index=8&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
 * [Speech Synthesis Markup Language (SSML) Reference](https://developer.amazon.com/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html)
+
+# Building Conversations
+## Alexa's Dialog Interface
+* [Enable Multi-Turn Dialog with Decision Tree Sample Skill](https://developer.amazon.com/blogs/alexa/post/5b0efd02-0ed0-42d5-b922-5ee594d30a38/new-alexa-skills-kit-template-build-an-alexa-decision-tree-skill) Amazon Alexa blog post, 2018
+* [Dialog Interface Reference](https://developer.amazon.com/docs/custom-skills/dialog-interface-reference.html) documentation
+## Multiple Choice Dialog
+* [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
 
 # API References
 * [alexa-sdk](https://www.npmjs.com/package/alexa-sdk)
