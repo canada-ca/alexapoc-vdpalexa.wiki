@@ -35,11 +35,17 @@
 ## Multiple Choice Dialog
 * [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
 
-## Capturing User Choices
-### AMAZON.LITERAL (replaced with AMAZON.SearchQuery)
+## Capture User Choices
+### Review User's Utterances
+* [Review the Intent History for a Custom Skill](https://developer.amazon.com/docs/custom-skills/review-intent-history-devconsole.html) documentation that can help in the design of better conversations
+
+### AMAZON.SearchQuery
+* [Enhance Speech Recognition of Your Alexa Skills with Phrase Slots and AMAZON.SearchQuery](https://developer.amazon.com/blogs/alexa/post/a2716002-0f50-4587-b038-31ce631c0c07/enhance-speech-recognition-of-your-alexa-skills-with-phrase-slots-and-amazon-searchquery) Amazon Alexa blog post, 2018
+
+### AMAZON.LITERAL
+_No longer recommended. Please use the more recent AMAZON.SearchQuery._
 * [Why a Custom Slot is the Literal Solution](https://developer.amazon.com/blogs/alexa/post/Tx3IHSFQSUF3RQP/why-a-custom-slot-is-the-literal-solution) Amazon Alexa blog post, 2018
 * [Tips and gotchas using Alexa custom slots](https://medium.com/voiceflow/tips-and-gotchas-using-alexa-custom-slots-b88f97f26b06) blog post that explains the use of [AMAZON.LITERAL](https://developer.amazon.com/docs/custom-skills/literal-slot-type-reference.html), 2017
-* [Review the Intent History for a Custom Skill](https://developer.amazon.com/docs/custom-skills/review-intent-history-devconsole.html) documentation that can help in the design of better conversations
 
 # API References
 * [alexa-sdk](https://www.npmjs.com/package/alexa-sdk)
