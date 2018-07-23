@@ -27,4 +27,4 @@ Tips & links:
 	* [AWS Landing Zone](https://aws.amazon.com/answers/aws-landing-zone/) multi-account AWS structure
 * Costing estimator: [Amazon Web Services Simple Monthly Calculator](https://calculator.s3.amazonaws.com/index.html)
 * [Government of Canada Security Control Profile for Cloud-based GC Services](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology/cloud-computing/government-canada-security-control-profile-cloud-based-it-services.html), see PBMM
-* [Region Table - Amazon AWS](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/)
+* [Region Table - Amazon AWS](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) - to find out the services offered per region
