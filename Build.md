@@ -35,6 +35,7 @@
 * [Build Advanced Alexa Skills: Confirm What Customers Want with Dialog Management](https://developer.amazon.com/blogs/alexa/post/3a23c045-b568-4a6a-8a8c-fd5511a08053/build-advanced-alexa-skills-confirm-what-customers-want-with-dialog-management) Amazon Alexa blog post that covers the Dialog Management and .addDelegateDirective(), 2018
 * [Enable Multi-Turn Dialog with Decision Tree Sample Skill](https://developer.amazon.com/blogs/alexa/post/5b0efd02-0ed0-42d5-b922-5ee594d30a38/new-alexa-skills-kit-template-build-an-alexa-decision-tree-skill) Amazon Alexa blog post, 2018
 * [Dialog Interface Reference](https://developer.amazon.com/docs/custom-skills/dialog-interface-reference.html) documentation
+* [Alexa Skill Sample - Alexa Pet Match Skill](https://github.com/alexa/skill-sample-nodejs-petmatch) on GitHub
 
 ## Multiple Choice Dialog
 * [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
