@@ -32,6 +32,7 @@
 # Building Conversations
 
 ## Alexa's Dialog Interface
+* [Build Advanced Alexa Skills: Confirm What Customers Want with Dialog Management](https://developer.amazon.com/blogs/alexa/post/3a23c045-b568-4a6a-8a8c-fd5511a08053/build-advanced-alexa-skills-confirm-what-customers-want-with-dialog-management) Amazon Alexa blog post that covers the Dialog Management and .addDelegateDirective(), 2018
 * [Enable Multi-Turn Dialog with Decision Tree Sample Skill](https://developer.amazon.com/blogs/alexa/post/5b0efd02-0ed0-42d5-b922-5ee594d30a38/new-alexa-skills-kit-template-build-an-alexa-decision-tree-skill) Amazon Alexa blog post, 2018
 * [Dialog Interface Reference](https://developer.amazon.com/docs/custom-skills/dialog-interface-reference.html) documentation
 
@@ -54,6 +55,7 @@ _No longer recommended. Please use the more recent AMAZON.SearchQuery._
 ## Remember User Choice
 ### Session Attributes
 * [How to Use Session Attributes in Your Alexa Skill to Enhance the Voice Experience](https://developer.amazon.com/blogs/alexa/post/08edaa00-59e2-46b7-aace-4080f2a87450/using-session-attributes-in-your-alexa-skill-to-enhance-the-voice-experience)
+* [Build Advanced Alexa Skills: Confirm What Customers Want with Dialog Management](https://developer.amazon.com/blogs/alexa/post/3a23c045-b568-4a6a-8a8c-fd5511a08053/build-advanced-alexa-skills-confirm-what-customers-want-with-dialog-management) Amazon Alexa blog post that covers Session Attributes, 2018
 
 ### Store and Retrieve values form DynamoDB
 * [Persistence - Training Module #4 by Big Nerd Ranch](https://developer.amazon.com/alexa-skills-kit/big-nerd-ranch/alexa-implementing-persistence) Amazon Alexa video and blog post, 2016
