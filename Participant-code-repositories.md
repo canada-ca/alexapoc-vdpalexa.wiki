@@ -17,4 +17,5 @@
 * [Health Canada's Recalls and Safety Alerts POC Skill](https://github.com/canada-ca/alexapoc-healthcanada-recalls)
 
 ## Boysie Tupaz
+* [Alexa Skill - Canada Child Benefit Program](https://github.com/canada-ca/alexapoc-ccbpaymentdates)
 * [Script to import Canada Child Benefit (CCB) payment dates into DynamoDB](https://github.com/BoysieTupaz/ccb-payment-dates)
