@@ -12,8 +12,8 @@ Yes. The creation of the first skill can be done using AWS Free Tier. Once the s
 
 # How do I communicate with Alexa?
 * Alexa Phone App for [Android](https://play.google.com/store/apps/details?id=com.amazon.dee.app&hl=en_CA) and [iPhone](https://itunes.apple.com/ca/app/amazon-alexa/id944011620?mt=8)
-  * Feature: **Alexa Drop-in** lets the user start a 2-way conversation between the phone app and an Echo device ([learn more](https://www.amazon.com/gp/help/customer/display.html?nodeId=202153130))
-  * Feature: **Routines** lets the user chain multiple commands under a single voice command ([learn more](https://www.the-ambient.com/how-to/how-to-use-alexa-routines-482))
+  * **Alexa Drop-in** Feature: lets the user start a 2-way conversation between the phone app and an Echo device ([learn more](https://www.amazon.com/gp/help/customer/display.html?nodeId=202153130))
+  * **Routines** Feature: lets the user chain multiple commands under a single voice command ([learn more](https://www.the-ambient.com/how-to/how-to-use-alexa-routines-482))
 * Alexa on Windows 10 via Cortana _"Cortana, open Alexa"_
   * [Microsoft Build: Cortana + Alexa Demo](https://www.youtube.com/watch?v=KxwjnuhNVIY) video, 2018
 * Alexa Echo
