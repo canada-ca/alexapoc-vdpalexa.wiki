@@ -20,6 +20,9 @@
 
 ### Connect to Web Services
 * [Add Dynamic Content to Your Skill to Keep Users Engaged over Time](https://developer.amazon.com/blogs/alexa/post/8be10dbe-48e4-4d7c-9638-8657ffdbeb9e/add-dynamic-content-to-your-skill-to-keep-users-engaged-over-time) Amazon Alexa blog post, 2017
+* Practical Node packages for await
+  * [node-fetch](https://www.npmjs.com/package/node-fetch)
+  * [Request-Promise-Native](https://www.npmjs.com/package/request-promise-native)
 
 ## Customize Alexa's Voice and Add Sounds
 * [Building Alexa Skills from Scratch - ASK Sound Library [Episode 8]](https://www.youtube.com/watch?v=lt0_jcXQpkI&index=7&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp) video, 2018
