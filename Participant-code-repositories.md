@@ -9,6 +9,7 @@
 
 ## Ainsley Bernard
 * [Alexa Skill - Transport Canada Vehicle Recall Information PoC](https://github.com/canada-ca/alexapoc-vrdb)
+* [Open Canada - Vehicle Recalls Database](https://open.canada.ca/data/en/dataset/1ec92326-47ef-4110-b7ca-959fab03f96d)
 * [Script to import the Vehicle Recalls Open Data set into DynamoDB](https://github.com/ainsleybernard/import-vrdb-data)
 
 ## Paul Coyte
