@@ -15,6 +15,9 @@ JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScrip
 * [JavaScript Portal](https://developer.mozilla.org/en-US/docs/Web/JavaScript) from Mozilla Developer Network
 * [The Modern JavaScript Tutorial](https://javascript.info/)
 
+## JavaScript FAQ
+* [Inline condition (iif)](https://stackoverflow.com/questions/8622580/javascript-iif-like-statement)
+
 ## Asynchronous programming and promises
 * [JavaScript Promises for Dummies](https://scotch.io/tutorials/javascript-promises-for-dummies)
 * [Async functions - making promises friendly (Google Developers)](https://developers.google.com/web/fundamentals/primers/async-functions)
