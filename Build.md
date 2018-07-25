@@ -8,8 +8,8 @@
 * Use [skillinator.io](https://skillinator.io/) to quickly generate the Lambda code from the corresponding Interaction Model that was built on the web. This tool was mentioned in this [video](https://www.youtube.com/watch?v=YmYLOLHBVg4&index=6&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp). From your terminal or command prompt, use **ask clone** to get a copy of the Interaction Model (en-CA.json file).
 
 ### Code-First Approach using ASK CLI
-* [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
 * [Quick Start Alexa Skills Kit Command Line Interface (ASK CLI)](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) ASK-CLI Documentation
+* [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
 * [ASK Software Development Kits](https://github.com/alexa?utf8=%E2%9C%93&q=alexa-skills-kit-sdk-for) source code posted on GitHub
 
 ### Internationalization
