@@ -5,6 +5,7 @@
 * [The New Alexa Skills Kit Developer Console Is Now Generally Available](https://developer.amazon.com/blogs/alexa/post/8914b24e-8546-4775-858c-becd800a3c2f/the-new-alexa-skills-kit-developer-console-is-now-generally-available) Amazon Alexa blog post, 2018
 * [Building your first Amazon Alexa Skill (Mar 2018)](https://www.youtube.com/watch?v=ei_q4saWwcE) video
 * [Alexa Development 101 - Full Amazon Echo tutorial course in one video!](https://www.youtube.com/watch?v=4SXCHvxRSNE)
+* Use [skillinator.io](https://skillinator.io/) to quickly generate the Lambda code from the corresponding Interaction Model that was built on the web. This tool was mentioned in this [video](https://www.youtube.com/watch?v=YmYLOLHBVg4&index=6&list=PL2KJmkHeYQTNwlZqLh_ptZhSNZf93e8Sp). From your terminal or command prompt, use **ask clone** to get a copy of the Interaction Model (en-CA.json file).
 
 ### Code-First Approach using ASK CLI
 * [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
