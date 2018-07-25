@@ -38,7 +38,7 @@
 * [Alexa Skill Sample - Alexa Pet Match Skill](https://github.com/alexa/skill-sample-nodejs-petmatch) on GitHub
 
 ## Multiple Choice Dialog
-* [Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) GitHub, uses [Twinery.org](http://twinery.org/2/)
+* [Alexa Skill Sample - Adventure Game](https://github.com/alexa/skill-sample-nodejs-adventure-game) on GitHub, uses [Twinery.org](http://twinery.org/2/)
 * [Introduction to Twine 2](https://www.youtube.com/playlist?list=PLFgjYYTq6xyjBtXJTvEaBTVUWxirY6q24) YouTube video, 2016
 
 ## Capture User Choices
