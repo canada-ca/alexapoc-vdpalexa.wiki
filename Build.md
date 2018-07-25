@@ -55,6 +55,9 @@ _No longer recommended. Please use the more recent AMAZON.SearchQuery._
 ### Session Attributes
 * [How to Use Session Attributes in Your Alexa Skill to Enhance the Voice Experience](https://developer.amazon.com/blogs/alexa/post/08edaa00-59e2-46b7-aace-4080f2a87450/using-session-attributes-in-your-alexa-skill-to-enhance-the-voice-experience)
 
+### Store and Retrieve values form DynamoDB
+* [Persistence - Training Module #4 by Big Nerd Ranch](https://developer.amazon.com/alexa-skills-kit/big-nerd-ranch/alexa-implementing-persistence) Amazon Alexa video and blog post, 2016
+
 # API References
 * [alexa-sdk](https://www.npmjs.com/package/alexa-sdk)
 * [alexa skill manifest](developer.amazon.com/docs/smapi/skill-manifest.html)
