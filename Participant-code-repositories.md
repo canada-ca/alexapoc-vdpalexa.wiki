@@ -4,6 +4,9 @@
 * [Script to import the Parks Canada Fees Open Data set into DynamoDB](https://github.com/thomasgohard/parks-canada-fees-importer)
 * [Parks Canada Fees Alexa Skill](https://github.com/thomasgohard/alexa-parks-canada-fees)
 
+## Pascal Chahine
+* [Alexa PoC Wiki](https://github.com/canada-ca/alexapoc-vdpalexa/wiki)
+
 ## Ainsley Bernard
 * [Alexa Skill - Transport Canada](https://github.com/canada-ca/alexapoc-vrdb) capable of retrieving vehicle recall information
 * [Script to import the Vehicle Recalls Open Data set into DynamoDB](https://github.com/ainsleybernard/import-vrdb-data)
