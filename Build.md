@@ -51,6 +51,10 @@ _No longer recommended. Please use the more recent AMAZON.SearchQuery._
 * [Why a Custom Slot is the Literal Solution](https://developer.amazon.com/blogs/alexa/post/Tx3IHSFQSUF3RQP/why-a-custom-slot-is-the-literal-solution) Amazon Alexa blog post, 2018
 * [Tips and gotchas using Alexa custom slots](https://medium.com/voiceflow/tips-and-gotchas-using-alexa-custom-slots-b88f97f26b06) blog post that explains the use of [AMAZON.LITERAL](https://developer.amazon.com/docs/custom-skills/literal-slot-type-reference.html), 2017
 
+## Remember User Choice
+### Session Attributes
+* [How to Use Session Attributes in Your Alexa Skill to Enhance the Voice Experience](https://developer.amazon.com/blogs/alexa/post/08edaa00-59e2-46b7-aace-4080f2a87450/using-session-attributes-in-your-alexa-skill-to-enhance-the-voice-experience)
+
 # API References
 * [alexa-sdk](https://www.npmjs.com/package/alexa-sdk)
 * [alexa skill manifest](developer.amazon.com/docs/smapi/skill-manifest.html)
