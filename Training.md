@@ -23,6 +23,7 @@ JavaScript is also known as [ECMAScript](https://en.wikipedia.org/wiki/ECMAScrip
 * [Async functions - making promises friendly (Google Developers)](https://developers.google.com/web/fundamentals/primers/async-functions)
 * [JavaScript Promises: an Introduction (Google Developers)](https://developers.google.com/web/fundamentals/primers/promises)
 * [Promises, async/await (The Modern JavaScript Tutorial)](https://javascript.info/async)
+* [Mastering Async Await in Node.js](https://blog.risingstack.com/mastering-async-await-in-nodejs/) blog post, 2017
 * [NodeJS for Building Alexa Skills - Video #5: Using Promises, async & await](https://www.youtube.com/watch?v=Ze6krw1W-mg&index=6&list=PLQm9P1qjjvxve36zlBLZ8i2_fhMjdgN0r) from Dabble Lab
 # Node.js
 
