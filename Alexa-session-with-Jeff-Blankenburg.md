@@ -110,3 +110,24 @@ A: Working on them now, will be called shapes.
 
 Q: What reports / reporting is available?  
 A: Yes, there is a analytics portal. Other 3rd party analytics tools, by adding the code to the skill.  
+
+Q: What kind of information is available about the user in the reporting?  
+A: You technically know nothing about the user. Anonymized ID to be able to track recurring users, but not information about the user is available through the analytics.
+
+Q: What is the Skill certification process?   
+A: The certification process is within the Amazon developer portal. There is an automated test for validation rules, and humans will review skill before the Skill is certified.
+icons, keywords, privacy policy, confirm whether costs, collect personal information, whether skill is for children (under 13), whether skill contains advertising (not allowed), testing instructions   
+
+Q: How frequently do skills need to be updated.
+A: No Amazon requirement for Skill to be updated.
+
+Q: What protections are in place for (fraudulent) Skills?
+A: Certification process usually catches these issues (fraud / scam). Updates to the Skill that change the voice interface  
+require the Skill to go through certification again.   
+Comment: We need to have an authentication means so that users can identify valid GC Skills.
+
+Q: Lessons learned from Georgia: Accent - issues, Content curation is the biggest challenge (not coding), Many Georgia agencies were building different Skills. looking at better managing content and skills for a better user experience.   
+A: Great points.
+Accent, need to train Alexa. Content and design are where the biggest efforts need to be focused.   
+
+
