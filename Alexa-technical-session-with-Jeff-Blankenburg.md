@@ -97,3 +97,14 @@ A: No more than 4 choices to the user. 1 breath rule.
 Q: When will the flash briefing Skill support ATOM?  
 A: Don't know, please post your feature request on [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote/suggestions/34940041-support-for-atom-feeds-in-flash-briefing-skill).   
 
+**CRA Canada Child Benefit Program data**
+Q: How do you publish a Skill that requires account linking?
+A: User has to enter their account details with the provider (e.g. Telus)
+
+Q: What security is provided for linking?  
+A: OAuth protocol is supported through HTTPS.  
+
+Q: A lot of Skills have low star rating, is there a feature within the Skill for capturing user feedback?
+A: Use search query slot to capture words the users say, use that to ask about their experience with the Skill.
+
+
