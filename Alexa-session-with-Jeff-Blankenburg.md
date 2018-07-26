@@ -126,8 +126,10 @@ A: Certification process usually catches these issues (fraud / scam). Updates to
 require the Skill to go through certification again.   
 Comment: We need to have an authentication means so that users can identify valid GC Skills.
 
-Q: Lessons learned from Georgia: Accent - issues, Content curation is the biggest challenge (not coding), Many Georgia agencies were building different Skills. looking at better managing content and skills for a better user experience.   
+Q: Lessons learned from Georgia: Accent - issues; Content curation is the biggest challenge (not coding); Many Georgia agencies were building different Skills - looking at better managing content and skills for a better user experience.   
 A: Great points.
 Accent, need to train Alexa. Content and design are where the biggest efforts need to be focused.   
+Comment: practice using Parks Canada National Parks fees data found that Alexa had problems recognizing many Park names. Had to build dictionaries & synonyms. Build taxonomies.   
+
 
 
