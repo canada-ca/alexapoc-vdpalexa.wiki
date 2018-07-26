@@ -87,7 +87,7 @@ Please go to [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-ale
 Q: Can Alexa send emails to users? Can you ask a user for permission to use their email address?  
 A: Not yet  
 
-Randomization
+Randomization of every response
 
 Q: Should I have multiple intents to cover dynamic content? 
 A: Have 1 intent with with a slot type that holds the required values.  
@@ -141,9 +141,10 @@ A: The frequencies that Alexa can accept have been tightened to keep that from h
 Q: Compared to other public sector presentations you have done, how did this one compare?  
 A: All the same data privacy & security questions. Great to see so much innovation.  
 
-For Skill launching:
+Take-aways for Skill launching:
 * Do user research to know what would be helpful for users of a voice assistant
 * Think about the design and conversation interaction
+* Follow [voice design standards](https://developer.amazon.com/designing-for-voice/)
 * Test with users
 * Make the data more voice friendly & well structured
 
