@@ -40,7 +40,12 @@
 	* Use an "invocation name" to open a Skill
 	* Utterances start commands
 	* Slots provide more context to the command / utterance
-
-
+	* Slots can be calculated (e.g. next Tuesday or within 4 miles)
+	* Recommend 7-10 examples when creating utterances (HelloIntent = Hi or Howdy or Hello or ...)
+* Requests & Responses
+* Tools
+	* Echosim
+	* Developers portal 
+	* SDK
 
 
