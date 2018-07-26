@@ -109,8 +109,9 @@ A: OAuth protocol is supported through HTTPS.
 Q: A lot of Skills have low star rating, is there a feature within the Skill for capturing user feedback?
 A: Use search query slot to capture words the users say, use that to ask about their experience with the Skill.
 
-[PSC Canada GC Jobs](https://www.amazon.com/Psc-canada-gc-jobs/dp/B07D7ZNFRK/ref=sr_1_1?s=digital-skills&ie=UTF8&qid=1532631309&sr=1-1&keywords=canada+gc+jobs)
+**[PSC Canada GC Jobs](https://www.amazon.com/Psc-canada-gc-jobs/dp/B07D7ZNFRK/ref=sr_1_1?s=digital-skills&ie=UTF8&qid=1532631309&sr=1-1&keywords=canada+gc+jobs)**
 * Lists GC open jobs 
 * Using DynamoDB
 * Would need to do account linking in order to be able to email job listings
+* Could group criteria in the same intent so that the user's speech doesn't have to be parsed by specific criteria
 
