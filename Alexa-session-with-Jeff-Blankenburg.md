@@ -49,7 +49,7 @@
 	* SDK
 SSML
 * Can add pauses
-* Speechcrons to create tones of voice
+* Speechcons to create tones of voice
 * To control speech, pitch & volume 
 * Add sound effects
 
