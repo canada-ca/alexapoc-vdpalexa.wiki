@@ -37,7 +37,7 @@ Recommend changing the invocation name, make sure that it is what a user would s
 Recommend when only 2 options for Alexa to give the user the answer, rather than have the user confirm the specific one
 
 
-HC Recalls and Safety Alerts (Paul Coyte)
+**HC Recalls and Safety Alerts (Paul Coyte)**
 * Skill lets you search for the recalls and find recall alerts
 * A lot of data in the data set, need to refine data to be more voice-ready
 * Data is from an API
@@ -46,4 +46,17 @@ HC Recalls and Safety Alerts (Paul Coyte)
 
 Jeff to share his presentation of "10 things a Skill should do".
 
+Q: Is there an architecture that allows a user to ask a question in one Skill and lets it leverage data from another Skill or launch another Skill? 
+A: Ability to pass from one Skill to another is being developed.
+
+Q: How could we manage GC Skills across departments so that there is a generic Q&A Skill that covers basic questions that span across departments?   
+A: If there are obvious divisions to a user, they should be in separate Skills. The divisions should be logical from a user perspective, and not from an organizational perspective.  
+This should push the adoption of micro-services & API use. Need commonality for voice commands in data structure.
+
+Q: If a user has enabled their Alexa device in Canadian English, they cannot access American English Skills. Will there be support for multiple languages?   
+A: Amazon will publish the Skill in other regions / languages (e.g. Australian English)   
+Canadian developers should add other English and French languages to every Skill that is developed so that Canadian users can access the Skill in the language that they enabled in their Alexa (of the English & French languages).
+
+Q: Is there Alexa certification training?  
+A: It is coming (Jeff is working with others to develop the training).  
 
