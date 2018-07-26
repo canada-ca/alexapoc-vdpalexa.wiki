@@ -13,6 +13,7 @@ Alexa translates speech to utterances, using:
 Intents:
 * Convert speech to intents (Alexa commands)
 * Provide response to user
+* Can customize responses & train Alexa to properly pronounce the responses
 
 Need to know:
 * What are the intents that my Skill has
