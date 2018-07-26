@@ -20,7 +20,7 @@ Need to know:
 * What is it intended to do
 
 ## Walk through of work done
-Parks Canada National Park Fees data
+**Parks Canada National Park Fees data**
 * Imported open data set to DynamoDB
 * No API for that data set, so needed Alexa to have access to the data
 * Structure of data had to be adjusted to import into the NoSQL DynamoDB, hosted on AWS
@@ -28,6 +28,9 @@ Parks Canada National Park Fees data
 * Sometimes the data set specifies "unknown' for specific fees
 * Created a custom list type to list the Park names - to handle the names of Parks in English, French and in indigenous languages
 
-Jeff using airtable.com and saves the same response 3 different times / ways: card answer, voice answer, display answer, 
+Q: Do we need to clean up our data tables or is there some other way to enable good Skills?  
+A: Data really needs curation in order to have good skills. 
+Jeff uses airtable.com instead of DynamoDB, and saves the same response 3 different times / ways: card answer, voice answer, and display answer to ensure that the Skill works well.   
 
+Recommend changing the invocation name, make sure that it is what a user would say.
 
