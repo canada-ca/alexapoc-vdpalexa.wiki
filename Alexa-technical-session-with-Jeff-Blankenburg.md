@@ -88,13 +88,12 @@ A: Not yet
 
 Randomization
 
-Q: Can I have multiple somethings (Ainsley, please put in the question and answer)?  
-A: Have 1 intent that has multiple whatsits.  
+Q: Should I have multiple intents to cover dynamic content? 
+A: Have 1 intent with with a slot type that holds the required values.  
 
 Q: What do we do when there are a lot of options we want to present to the user?  
 A: No more than 4 choices to the user. 1 breath rule.  
 
 Q: When will the flash briefing Skill support ATOM?  
 A: Don't know, please post your feature request on [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote/suggestions/34940041-support-for-atom-feeds-in-flash-briefing-skill).   
-
 
