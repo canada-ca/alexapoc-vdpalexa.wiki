@@ -10,7 +10,7 @@ Notes from July 26 morning session:
 * Thank Amazon for stepping up to work with us
 
 ## Amazon introduction (Ray Hession)
-* 
+* AWS is passionate about providing modern digital services to Canadian citizens and we are thrilled to be involved with OneGC and it's GC client departments to identify new and innovative ways to deliver voice assisted services from Amazon Alexa.
 
 ## Jeff Blankenburg
 * Voice represents the next big disruption
@@ -18,4 +18,8 @@ Notes from July 26 morning session:
 * Alexa enables convenient laziness
 * Many uses for Alexa for business
 * Global expansion
-
+	* Intention is to have Alexa wherever Amazon is.
+* Need for skills that answer general questions
+	* Jeff has built a Skill that answers questions for developers
+	* Demo dev tips Skill (https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG)
+	* Can simulate Alexa at echsim.io
