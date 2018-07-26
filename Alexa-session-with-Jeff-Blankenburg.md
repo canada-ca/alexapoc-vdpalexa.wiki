@@ -21,5 +21,5 @@ Notes from July 26 morning session:
 	* Intention is to have Alexa wherever Amazon is.
 * Need for skills that answer general questions
 	* Jeff has built a Skill that answers questions for developers
-	* Demo dev tips Skill (https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG)
-	* Can simulate Alexa at echsim.io
+	* Demo [Dev Tips Skill](https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG) (https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG)
+	* Can simulate Alexa at [echosim.io](https://echosim.io/)
