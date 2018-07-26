@@ -56,6 +56,7 @@ This should push the adoption of micro-services & API use. Need commonality for 
 Q: If a user has enabled their Alexa device in Canadian English, they cannot access American English Skills. Will there be support for multiple languages?   
 A: Amazon will publish the Skill in other regions / languages (e.g. Australian English)   
 Canadian developers should add other English and French languages to every Skill that is developed so that Canadian users can access the Skill in the language that they enabled in their Alexa (of the English & French languages).
+**To note:** When new version of English or French are launched, it is up to the Skill provider to make sure that they are enabled for their Skill.
 
 Q: Is there Alexa certification training?  
 A: It is coming (Jeff is working with others to develop the training).  
@@ -117,4 +118,11 @@ A: Use search query slot to capture words the users say, use that to ask about t
 
 (Pascal, please add your question and answer here. Alexa tools)
 Comment: use [Alexa blueprints](https://blueprints.amazon.com/)
+
+Q: I haven't been able to get the Alexa and Cortana integration to work. Any ideas? What about Alexa browser integration?
+A: Jeff is working on Cortana and also browser integration.
+
+Q: What about notifications on Alexa?
+A: Still in developer preview. Want to make sure that the notifications are not annoying to the user.
+
 
