@@ -90,3 +90,6 @@ Randomization
 
 Q: Can I have multiple somethings (Ainsley, please put in the question and answer)?  
 A: Have 1 intent that has multiple whatsits.  
+
+Q: What do we do when there are a lot of options
+A: No more than 4 choices to the user. 1 breath rule.
