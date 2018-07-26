@@ -29,6 +29,8 @@
 * [Alexa Skills Kit](https://developer.amazon.com/alexa-skills-kit)
 * Natural language processing
 	* Take speech to utterances to intention (intent)
-
+	* Imagine a DVD player, the buttons could be considered "intents" or commands that the DVD player can perform
+	* Fallback intents are for utterances that are not expected or that cannot be executed by the Skill
+	* For each intent, there is code behind it
 
 
