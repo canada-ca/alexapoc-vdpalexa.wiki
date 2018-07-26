@@ -1,4 +1,4 @@
-Notes from July 26 morning session:
+# Notes from July 26 morning session:
 
 ## Opening remarks (Patrick Lagioia)
 * OneGC vision to allow for seamless access to government services and information. So that citizens receive any service, on any Platform, on any Device, with any Partner 
@@ -23,3 +23,12 @@ Notes from July 26 morning session:
 	* Jeff has built a Skill that answers questions for developers
 	* Demo [Dev Tips Skill](https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG) (https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG)
 	* Can simulate Alexa at [echosim.io](https://echosim.io/)
+* 2 sides to every Skill:
+	* Voice interface
+	* Code side (recommend to start on AWS Lambda)
+* [Alexa Skills Kit](https://developer.amazon.com/alexa-skills-kit)
+* Natural language processing
+	* Take speech to utterances to intention (intent)
+
+
+
