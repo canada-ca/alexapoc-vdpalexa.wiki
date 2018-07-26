@@ -60,3 +60,8 @@ Canadian developers should add other English and French languages to every Skill
 Q: Is there Alexa certification training?  
 A: It is coming (Jeff is working with others to develop the training).  
 
+Q: Can Alexa be used as a textchat or chatbot? Build once, use twice.
+A: Amazon has a service called Lex. It is not really feasible to use Alexa as a chatbot, but it is possible to use Lex to develop a chatbot.   
+The backend work could be used for Alexa, chatbot and call centre.
+
+
