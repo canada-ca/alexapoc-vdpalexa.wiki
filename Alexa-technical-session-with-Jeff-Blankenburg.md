@@ -26,7 +26,8 @@ Parks Canada National Park Fees data
 * Structure of data had to be adjusted to import into the NoSQL DynamoDB, hosted on AWS
 * Can ask for the fees for a national Park
 * Sometimes the data set specifies "unknown' for specific fees
+* Created a custom list type to list the Park names - to handle the names of Parks in English, French and in indigenous languages
 
-
+Jeff using airtable.com and saves the same response 3 different times / ways: card answer, voice answer, display answer, 
 
 
