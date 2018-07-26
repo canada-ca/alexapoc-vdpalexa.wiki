@@ -139,6 +139,6 @@ A: Not sure, very large number, maybe 50,000.
 
 Q: Designing for voice is the big challenge, what are the successful use cases?   
 A: If there are important things that people want to do that takes more than 3 clicks in current process, focus Skill building with those functions. Think of how voice or audio can enhance the experience.  
-
+Comment: think of voice as part of the service ecosystem for the GC.   
 
 
