@@ -141,11 +141,5 @@ Q: Designing for voice is the big challenge, what are the successful use cases?
 A: If there are important things that people want to do that takes more than 3 clicks in current process, focus Skill building with those functions (3 click test). Think of how voice or audio can enhance the experience. There are things that don't translate to voice (e.g. filling out an entire form). User testing. Bring in users. Try it out. Adapt.  
 Comment: think of voice as part of the service ecosystem for the GC.
 
-### [Alexa Uservoice](alexa.uservoice.com)
-
-Portal to request and vote on potential new alexa features.
-
-[Click here to vote for dynamic slot types :)](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote/suggestions/33499096-dynamic-slot-values)
-
 
 
