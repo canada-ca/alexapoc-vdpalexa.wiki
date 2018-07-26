@@ -138,7 +138,7 @@ Questions about security and Protected B:
 Q: What about using frequencies that humans can't hear to invoke Alexa?  
 A: The frequencies that Alexa can accept have been tightened to keep that from happening.   
 
-Q: Compared to other public sector presentations you have done, how did this one compare?
-A: All the same data privacy & security questions. Great to see so much innovation.
+Q: Compared to other public sector presentations you have done, how did this one compare?  
+A: All the same data privacy & security questions. Great to see so much innovation.  
 
-Thanks to all!!
+Thanks to all!!  
