@@ -47,5 +47,11 @@
 	* Echosim
 	* Developers portal 
 	* SDK
+SSML
+* Can add pauses
+* Speechcrons to create tones of voice
+* To control speech, pitch & volume 
+* Add sound effects
+Demo
 
 
