@@ -21,7 +21,7 @@
 	* Intention is to have Alexa wherever Amazon is.
 * Need for skills that answer general questions
 	* Jeff has built a Skill that answers questions for developers
-	* Demo [Dev Tips Skill](https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG) (https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG)
+	* Demo [Dev Tips Skill](https://www.amazon.com/Amazon-Alexa-Devs-Dev-Tips/dp/B076KTL1QG)
 	* Can simulate Alexa at [echosim.io](https://echosim.io/)
 * 2 sides to every Skill:
 	* Voice interface
@@ -32,5 +32,15 @@
 	* Imagine a DVD player, the buttons could be considered "intents" or commands that the DVD player can perform
 	* Fallback intents are for utterances that are not expected or that cannot be executed by the Skill
 	* For each intent, there is code behind it
+* Alexa does not (yet) understand emotional voice cues
+* Automatic Speech Recognition (ASR)
+	* To provide context for Alexa to better provide what the user is asking
+	* Use a "wake word" to start Alexa = Alexa
+	* Use "open" to launch
+	* Use an "invocation name" to open a Skill
+	* Utterances start commands
+	* Slots provide more context to the command / utterance
+
+
 
 
