@@ -13,10 +13,20 @@ Alexa translates speech to utterances, using:
 Intents:
 * Convert speech to intents (Alexa commands)
 * Provide response to user
-* Can customize responses & train Alexa to properly pronounce the responses
+	* Can customize responses & train Alexa to properly pronounce the responses
 
 Need to know:
 * What are the intents that my Skill has
 * What is it intended to do
+
+## Walk through of work done
+Parks Canada National Park Fees data
+* Imported open data set to DynamoDB
+* No API for that data set, so needed Alexa to have access to the data
+* Structure of data had to be adjusted to import into the NoSQL DynamoDB, hosted on AWS
+* Can ask for the fees for a national Park
+* Sometimes the data set specifies "unknown' for specific fees
+
+
 
 
