@@ -85,4 +85,7 @@ Please go to [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-ale
 Q: Can Alexa send emails to users? Can you ask a user for permission to use their email address?  
 A: Not yet  
 
+Randomization
 
+Q: Can I have multiple somethings (Ainsley, please put in the question and answer)?  
+A: Have 1 intent that has multiple whatsits.  
