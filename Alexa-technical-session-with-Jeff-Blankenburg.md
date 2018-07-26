@@ -65,5 +65,5 @@ A: Amazon has a service called Lex. It is not really feasible to use Alexa as a 
 The backend work could be used for Alexa, chatbot and call centre.
 
 Q: What about sign language?   
-A: Most Alexa devices don't have cameras. Jeff saw a video where someone.
+A: Most Alexa devices don't have cameras. Jeff saw a video where someone. [Here](https://www.theverge.com/2018/7/24/17606614/amazon-alexa-echo-mod-sign-language-gestures-ai).
 
