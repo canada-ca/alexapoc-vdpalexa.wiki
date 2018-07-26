@@ -9,7 +9,9 @@
 * To foster innovation in the GC, we have been working with 4 departments (CRA, HC, ISED, and TC) to explore the use of voice assistants
 * Thank Amazon for stepping up to work with us
 
-## Amazon introduction (Ray Hession)
+## Amazon introduction (Simon Gaiger & Ray Hession)
+* Showed video of Australian use of Alexa in a health care setting.
+	* [Voice activation device for spinal patients](https://www.9news.com.au/national/2018/05/08/20/58/voice-activation-device-hospital-spinal-patients)
 * AWS is passionate about providing modern digital services to Canadian citizens and we are thrilled to be involved with OneGC and it's GC client departments to identify new and innovative ways to deliver voice assisted services from Amazon Alexa.
 
 ## Jeff Blankenburg
