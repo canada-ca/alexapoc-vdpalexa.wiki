@@ -64,8 +64,49 @@ Skills not using Alexa voice: [The Wayne Investigation](https://www.amazon.com/W
 1. Watch real customers using your skills. Even before coding, try playacting.
 1. Simulate human speech as much as possible.
 
-Q: Is there a geo-lock down when naming a Skill? What if there is a name collision?
+Q: Is there a geo-lock down when naming a Skill? What if there is a name collision?   
 A: Duplicate Skill names are allowed in the Skill Store. If a user has installed more than 1 Skill with the same name, Alexa will invoke in the order it was enabled.
 
+Cost
+* No charge from Alexa
+* Cost for labour to create
+* There could be cloud use and storage costs
+	* There may be credits available for AWS once Skill is published
 
+**Help is available**
+alexa.design/guide
+alexa.design/officehours
+Some help livestreaming on Twitch
 
+Q: Does Alexa allow user personalization
+A: Kind of, voice profiles are in developer preview.
+
+Q: Skills with authentication?  
+A: Yes, Capital One, Domino's pizza. Using OAuth.  
+
+Q: Does that mean that others would have access to an authenticated skill?  
+A: Yes  
+
+Q: Can you personalize how Alexa sounds in the skill?  
+A: Yes  
+
+Q: Looking at chatbot, start with good IA, and good grouping. Is that in line with how Skills are developed?  
+A: Sounds like it is in line with what we would do. At Amazon we work backwards from the customer view. Serve customer expectations 1st.
+
+Q: Does it have a private mode?
+A: Not a private mode exactly, not an incognito browser. The utterances are only kept in the app. If you go in to the app, you can delete entries.
+
+Q: Language? Is Canadian French coming?
+A: Yes, it is coming. Alexa does not switch languages.
+
+Q: What is the demographic data for Canadian users?
+A: Information not available at session.
+
+Q: Is the Alexa microphone always on?
+A: The microphone is only listening when the wake word (Alexa) has been invoked (and blue light is on); and there is a hardware mute button.
+
+Q: Does Amazon provide architectural recommendations based on what has worked well?  
+A: Working on them now, will be called shapes.  
+
+Q: What reports / reporting is available?  
+A: Yes, there is a analytics portal. Other 3rd party analytics tools, by adding the code to the skill.  
