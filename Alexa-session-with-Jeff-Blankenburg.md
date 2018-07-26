@@ -131,5 +131,14 @@ A: Great points.
 Accent, need to train Alexa. Content and design are where the biggest efforts need to be focused.   
 Comment: practice using Parks Canada National Parks fees data found that Alexa had problems recognizing many Park names. Had to build dictionaries & synonyms. Build taxonomies.   
 
+Q: Is it possible to have a single taxonomy or synonym list to support multiple Skills?
+A: Not today. But the Skill taxonomy can be fed through an API, and can be accessed by any Skill (provided it is an open API or that the Skill or developer has access).   
+
+Q: Is there a maximum number of synonyms per term?
+A: Not sure, very large number, maybe 50,000.
+
+Q: Designing for voice is the big challenge, what are the successful use cases?  
+A: If there are important things that people want to do that takes more than 3 clicks in current process, focus Skill building with those functions.  
+
 
 
