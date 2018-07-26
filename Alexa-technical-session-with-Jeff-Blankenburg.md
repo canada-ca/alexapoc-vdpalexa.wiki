@@ -81,6 +81,7 @@ A: No, you need to build fuzzy matching behind the scenes.
 Please go to [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote) to add feature requests. Please post them here!
 * Add a postal code feature request
 * #1 feature request is time zone
+* [Click here to vote for dynamic slot types :)](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote/suggestions/33499096-dynamic-slot-values)
 
 Q: Can Alexa send emails to users? Can you ask a user for permission to use their email address?  
 A: Not yet  
