@@ -115,3 +115,6 @@ A: Use search query slot to capture words the users say, use that to ask about t
 * Would need to do account linking in order to be able to email job listings
 * Could group criteria in the same intent so that the user's speech doesn't have to be parsed by specific criteria
 
+(Pascal, please add your question and answer here. Alexa tools)
+Comment: use [Alexa blueprints](https://blueprints.amazon.com/)
+
