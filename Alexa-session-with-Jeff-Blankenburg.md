@@ -65,7 +65,7 @@ Skills not using Alexa voice: [The Wayne Investigation](https://www.amazon.com/W
 1. Simulate human speech as much as possible.
 
 Q: Is there a geo-lock down when naming a Skill? What if there is a name collision?   
-A: Duplicate Skill names are allowed in the Skill Store. If a user has installed more than 1 Skill with the same name, Alexa will invoke in the order it was enabled.
+A: Duplicate Skill names are allowed in the Skill Store. If a user has installed more than 1 Skill with the same name, Alexa will invoke in the order it was enabled.  
 
 Cost
 * No charge from Alexa
@@ -78,8 +78,8 @@ alexa.design/guide
 alexa.design/officehours
 Some help livestreaming on Twitch
 
-Q: Does Alexa allow user personalization
-A: Kind of, voice profiles are in developer preview.
+Q: Does Alexa allow user personalization   
+A: Kind of, voice profiles are in developer preview.  
 
 Q: Skills with authentication?  
 A: Yes, Capital One, Domino's pizza. Using OAuth.  
@@ -91,19 +91,19 @@ Q: Can you personalize how Alexa sounds in the skill?
 A: Yes  
 
 Q: Looking at chatbot, start with good IA, and good grouping. Is that in line with how Skills are developed?  
-A: Sounds like it is in line with what we would do. At Amazon we work backwards from the customer view. Serve customer expectations 1st.
+A: Sounds like it is in line with what we would do. At Amazon we work backwards from the customer view. Serve customer expectations 1st.  
 
-Q: Does it have a private mode?
-A: Not a private mode exactly, not an incognito browser. The utterances are only kept in the app. If you go in to the app, you can delete entries.
+Q: Does it have a private mode?  
+A: Not a private mode exactly, not an incognito browser. The utterances are only kept in the app. If you go in to the app, you can delete entries.  
 
-Q: Language? Is Canadian French coming?
-A: Yes, it is coming. Alexa does not switch languages.
+Q: Language? Is Canadian French coming?  
+A: Yes, it is coming. Alexa does not switch languages.  
 
-Q: What is the demographic data for Canadian users?
-A: Information not available at session.
+Q: What is the demographic data for Canadian users?  
+A: Information not available at session.  
 
-Q: Is the Alexa microphone always on?
-A: The microphone is only listening when the wake word (Alexa) has been invoked (and blue light is on); and there is a hardware mute button.
+Q: Is the Alexa microphone always on?  
+A: The microphone is only listening when the wake word (Alexa) has been invoked (and blue light is on); and there is a hardware mute button.  
 
 Q: Does Amazon provide architectural recommendations based on what has worked well?  
 A: Working on them now, will be called shapes.  
@@ -112,33 +112,33 @@ Q: What reports / reporting is available?
 A: Yes, there is a analytics portal. Other 3rd party analytics tools, by adding the code to the skill.  
 
 Q: What kind of information is available about the user in the reporting?  
-A: You technically know nothing about the user. Anonymized ID to be able to track recurring users, but not information about the user is available through the analytics.
+A: You technically know nothing about the user. Anonymized ID to be able to track recurring users, but not information about the user is available through the analytics.  
 
 Q: What is the Skill certification process?   
 A: The certification process is within the Amazon developer portal. There is an automated test for validation rules, and humans will review skill before the Skill is certified.
 icons, keywords, privacy policy, confirm whether costs, collect personal information, whether skill is for children (under 13), whether skill contains advertising (not allowed), testing instructions   
 
-Q: How frequently do skills need to be updated.
-A: No Amazon requirement for Skill to be updated.
+Q: How frequently do skills need to be updated?  
+A: No Amazon requirement for Skill to be updated.  
 
-Q: What protections are in place for (fraudulent) Skills?
+Q: What protections are in place for (fraudulent) Skills?  
 A: Certification process usually catches these issues (fraud / scam). Updates to the Skill that change the voice interface  
 require the Skill to go through certification again.   
-Comment: We need to have an authentication means so that users can identify valid GC Skills.
+Comment: We need to have an authentication means so that users can identify valid GC Skills.  
 
 Q: Lessons learned from Georgia: Accent - issues; Content curation is the biggest challenge (not coding); Many Georgia agencies were building different Skills - looking at better managing content and skills for a better user experience.   
-A: Great points.
+A: Great points.  
 Accent, need to train Alexa. Content and design are where the biggest efforts need to be focused.   
 Comment: practice using Parks Canada National Parks fees data found that Alexa had problems recognizing many Park names. Had to build dictionaries & synonyms. Build taxonomies.   
 
-Q: Is it possible to have a single taxonomy or synonym list to support multiple Skills?
+Q: Is it possible to have a single taxonomy or synonym list to support multiple Skills?  
 A: Not today. But the Skill taxonomy can be fed through an API, and can be accessed by any Skill (provided it is an open API or that the Skill or developer has access).   
 
-Q: Is there a maximum number of synonyms per term?
-A: Not sure, very large number, maybe 50,000.
+Q: Is there a maximum number of synonyms per term?  
+A: Not sure, very large number, maybe 50,000.  
 
-Q: Designing for voice is the big challenge, what are the successful use cases?  
-A: If there are important things that people want to do that takes more than 3 clicks in current process, focus Skill building with those functions.  
+Q: Designing for voice is the big challenge, what are the successful use cases?   
+A: If there are important things that people want to do that takes more than 3 clicks in current process, focus Skill building with those functions. Think of how voice or audio can enhance the experience.  
 
 
 
