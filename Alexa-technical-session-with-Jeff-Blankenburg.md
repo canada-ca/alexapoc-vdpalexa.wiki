@@ -135,3 +135,10 @@ Questions about security and Protected B:
 * Also see the [Government of Canada Cloud Adoption Strategy: 2018 update](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology/cloud-computing/government-canada-cloud-adoption-strategy.html)
 * [Direction on the Secure Use of Commercial Cloud Services](https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy/security-identity-management/direction-secure-use-commercial-cloud-services-spin.html)
 
+Q: What about using frequencies that humans can't hear to invoke Alexa?  
+A: The frequencies that Alexa can accept have been tightened to keep that from happening.   
+
+Q: Compared to other public sector presentations you have done, how did this one compare?
+A: All the same data privacy & security questions. Great to see so much innovation.
+
+Thanks to all!!
