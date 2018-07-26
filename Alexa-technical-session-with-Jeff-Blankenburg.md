@@ -130,4 +130,8 @@ A: Jeff is working on Cortana and also browser integration.
 Q: What about notifications on Alexa?
 A: Still in developer preview. Want to make sure that the notifications are not annoying to the user.
 
+Questions about security and Protected B:
+* Please post questions on the [GCcollab OneGC Group](https://gccollab.ca/groups/profile/154708/onegc-ungc)
+* Also see the [Government of Canada Cloud Adoption Strategy: 2018 update](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology/cloud-computing/government-canada-cloud-adoption-strategy.html)
+* [Direction on the Secure Use of Commercial Cloud Services](https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy/security-identity-management/direction-secure-use-commercial-cloud-services-spin.html)
 
