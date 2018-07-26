@@ -52,6 +52,8 @@ SSML
 * Speechcrons to create tones of voice
 * To control speech, pitch & volume 
 * Add sound effects
-Demo
+
+Demo of Skill using sound effects or audio files to replace Alexa voice
+Skills not using Alexa voice: The Wayne investigation or Lie Swatter 
 
 
