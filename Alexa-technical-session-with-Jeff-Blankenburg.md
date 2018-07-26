@@ -64,4 +64,6 @@ Q: Can Alexa be used as a textchat or chatbot? Build once, use twice.
 A: Amazon has a service called Lex. It is not really feasible to use Alexa as a chatbot, but it is possible to use Lex to develop a chatbot.   
 The backend work could be used for Alexa, chatbot and call centre.
 
+Q: What about sign language?   
+A: Most Alexa devices don't have cameras. Jeff saw a video where someone.
 
