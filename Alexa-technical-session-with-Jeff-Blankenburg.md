@@ -37,7 +37,7 @@ Recommend changing the invocation name, make sure that it is what a user would s
 Recommend when only 2 options for Alexa to give the user the answer, rather than have the user confirm the specific one
 
 
-**HC Recalls and Safety Alerts (Paul Coyte)**
+**HC Recalls and Safety Alerts**
 * Skill lets you search for the recalls and find recall alerts
 * A lot of data in the data set, need to refine data to be more voice-ready
 * Data is from an API
