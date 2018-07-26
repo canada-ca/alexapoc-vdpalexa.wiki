@@ -116,11 +116,11 @@ A: Use search query slot to capture words the users say, use that to ask about t
 * Would need to do account linking in order to be able to email job listings
 * Could group criteria in the same intent so that the user's speech doesn't have to be parsed by specific criteria
 
-(Pascal, please add your question and answer here. Alexa tools)
+(Pascal, please add your question and answer here. Alexa developer tools)
 More development tools:
-[https://codefresh.io/continuous-delivery/serverless/ci-cd-serverless/ ](https://codefresh.io/continuous-delivery/serverless/ci-cd-serverless/ )
-[https://read.acloud.guru/continuous-deployment-with-serverless-and-circleci-772f990820ee](https://read.acloud.guru/continuous-deployment-with-serverless-and-circleci-772f990820ee)
-[https://docs.aws.amazon.com/lambda/latest/dg/automating-deployment.html](https://docs.aws.amazon.com/lambda/latest/dg/automating-deployment.html)
+* [https://codefresh.io/continuous-delivery/serverless/ci-cd-serverless/ ](https://codefresh.io/continuous-delivery/serverless/ci-cd-serverless/ )
+* [https://read.acloud.guru/continuous-deployment-with-serverless-and-circleci-772f990820ee](https://read.acloud.guru/continuous-deployment-with-serverless-and-circleci-772f990820ee)
+* [https://docs.aws.amazon.com/lambda/latest/dg/automating-deployment.html](https://docs.aws.amazon.com/lambda/latest/dg/automating-deployment.html)
 
 Comment: use [Alexa blueprints](https://blueprints.amazon.com/)
 
