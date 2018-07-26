@@ -9,3 +9,13 @@ Notes from July 26 morning session:
 * To foster innovation in the GC, we have been working with 4 departments (CRA, HC, ISED, and TC) to explore the use of voice assistants
 * Thank Amazon for stepping up to work with us
 
+## Amazon introduction (Ray Hession)
+* 
+
+## Jeff Blankenburg
+* Voice represents the next big disruption
+* Alexa is available for free through the Alexa Voice Service
+* Alexa enables convenient laziness
+* Many uses for Alexa for business
+* Global expansion
+
