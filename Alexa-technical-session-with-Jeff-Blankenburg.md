@@ -74,5 +74,15 @@ A: Alexa can be trained for a user's pronunciation and will learn how that perso
 * User can find vehicle recalls 
 * To improve: use dialogue management to be able to let the user say year and make of vehicle
 	* Based on pattern matching against slots in the Skill
-* See Jeff's video series on Star Wars database
+* See Jeff's video series on Star Wars database  
+
+Q: Can you do slot types matching based on user's speech?  
+A: No, you need to build fuzzy matching behind the scenes.  
+Please go to [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote) to add feature requests. Please post them here!
+* Add a postal code feature request
+* #1 feature request is time zone
+
+Q: Can Alexa send emails to users? Can you ask a user for permission to use their email address?  
+A: Not yet  
+
 
