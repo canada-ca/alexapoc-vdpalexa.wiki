@@ -91,5 +91,10 @@ Randomization
 Q: Can I have multiple somethings (Ainsley, please put in the question and answer)?  
 A: Have 1 intent that has multiple whatsits.  
 
-Q: What do we do when there are a lot of options
-A: No more than 4 choices to the user. 1 breath rule.
+Q: What do we do when there are a lot of options we want to present to the user?  
+A: No more than 4 choices to the user. 1 breath rule.  
+
+Q: When will the flash briefing Skill support ATOM?  
+A: Don't know, please post your feature request on [alexa.uservoice.com](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote).   
+
+
