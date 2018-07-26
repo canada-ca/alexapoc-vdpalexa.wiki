@@ -53,7 +53,19 @@ SSML
 * To control speech, pitch & volume 
 * Add sound effects
 
-Demo of Skill using sound effects or audio files to replace Alexa voice
-Skills not using Alexa voice: The Wayne investigation or Lie Swatter 
+Demo of Skill using sound effects or audio files to replace Alexa voice  
+Skills not using Alexa voice: [The Wayne Investigation](https://www.amazon.com/Warner-Bros-The-Wayne-Investigation/dp/B01C9AX5VY/ref=sr_1_1?s=digital-skills&ie=UTF8&qid=1532617334&sr=1-1) or Lie Swatter 
+
+**Designing for voice:**
+1. Have a clear purpose
+1. Make it discoverable
+1. Think through the interaction / conversation with the user
+1. Handle unexpected utterances gracefully
+1. Watch real customers using your skills. Even before coding, try playacting.
+1. Simulate human speech as much as possible.
+
+Q: Is there a geo-lock down when naming a Skill? What if there is a name collision?
+A: Duplicate Skill names are allowed in the Skill Store. If a user has installed more than 1 Skill with the same name, Alexa will invoke in the order it was enabled.
+
 
 
