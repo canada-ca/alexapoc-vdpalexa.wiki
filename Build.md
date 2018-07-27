@@ -11,6 +11,7 @@
 * [Quick Start Alexa Skills Kit Command Line Interface (ASK CLI)](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html) ASK-CLI Documentation
 * [Introduction to the Alexa Skills Kit CLI (ASK-CLI)](https://www.youtube.com/watch?v=p-zlSdixCZ4) video, 2017
 * [ASK Software Development Kits](https://github.com/alexa?utf8=%E2%9C%93&q=alexa-skills-kit-sdk-for) source code posted on GitHub
+* Known Issues: Please refer to the [[Known Issues]] page for possible problems related to Node.js runtime defaulting to 6.10 instead of 8.10.
 
 ### Internationalization
 * [Develop Skills in Multiple Languages](https://developer.amazon.com/docs/custom-skills/develop-skills-in-multiple-languages.html) Amazon Alexa documentation
