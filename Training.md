@@ -56,6 +56,7 @@ Advanced courses if interested - _not required for the Alexa POC_
 
 ## Alexa Courses
 * [Introduction to Alexa](https://www.codecademy.com/learn/learn-alexa) on codecacademy
+* [Trailhead Innovate with Alexa and Amazon Web Services](https://trailhead.salesforce.com/en/trails/innovate-with-alexa-and-amazon-web-services)
 
 ## Alexa Code Samples
 * [Amazon Skills Blueprints](https://blueprints.amazon.com/) will help you get started in minutes
