@@ -16,6 +16,7 @@
 * [Alexa Skill - Health Canada's Recalls and Safety Alerts PoC](https://github.com/canada-ca/alexapoc-healthcanada-recalls)
 * [Script for uploading recalls data into DynamoDB](https://github.com/coyt0001/hcrecalls-dynamodb-loader)
 * [Lambda script used to upload JSON pushed from Kinesis to Elasticsearch](https://github.com/coyt0001/hcrecalls-lambda-kinesis-to-elasticsearch)
+* [Open Data - Recalls and Safety Alerts](http://healthycanadians.gc.ca/connect-connectez/data-donnees/recall-alert-rappel-avis-eng.php)
 
 ## Boysie Tupaz
 * [Alexa Skill - Canada Child Benefit Program PoC](https://github.com/canada-ca/alexapoc-ccbpaymentdates)
