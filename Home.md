@@ -6,8 +6,11 @@
 * [[Setup]]
 * [[Training]]
   * [[Build Hello World!]]
-  * [[Developer session on AWS]]
   * [[DynamoDB Tutorial]]
+* Meetings with Amazon
+  * [[Developer session on AWS]] with AWS Canada
+  * [[Alexa session with Jeff Blankenburg]] from the Alexa team
+  * [[Alexa technical session with Jeff Blankenburg]] from the Alexa team
 * [[Design]]
 * [[Build]]
 * [[Test]]
