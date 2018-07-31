@@ -5,6 +5,7 @@
 * [Voice Design 101: An Introduction](https://www.youtube.com/watch?v=XdUooJoTKcA) video from Amazon Alexa
 * [Google Assistant - Conversation Design](https://designguidelines.withgoogle.com/conversation/conversation-design/welcome.html#welcome-how-to-use-this-site) documentation
 * [How to Design Voice User Interfaces](https://www.interaction-design.org/literature/article/how-to-design-voice-user-interfaces) article, 2018
+* [Alexa best practices](https://developer.amazon.com/blogs/alexa/post/7f0e24f5-8957-4fa2-a243-ceffc95750eb/best-practices-to-make-your-alexa-skills-eligible-for-amazon-promotion?&sc_category=Owned&sc_channel=SM&sc_campaign=BlogHow&sc_publisher=SM&sc_content=Content&sc_funnel=Visit&sc_country=WW&sc_medium=Owned_SM_BlogHow_SM_Content_Visit_WW_Unknown&sc_segment=Unknown)
 
 # Design Experience
 * [Adventures in conversational interface: designing for the Amazon Echo](https://medium.com/cbc-digital-labs/adventures-in-conversational-interface-designing-for-the-amazon-echo-be15d792ae49), CBC/Radio-Canada blog post, 2017
