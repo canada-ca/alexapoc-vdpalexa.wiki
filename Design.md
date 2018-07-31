@@ -2,7 +2,7 @@
 * [Amazon Alexa Voice Design Guide](https://developer.amazon.com/designing-for-voice/) documentation from Amazon Alexa
 * [Guide: 10 Things Every Alexa Skill Should Do](https://build.amazonalexadev.com/10_things_every_skill_should_do_v2.html) downloadable document from Amazon Alexa
 * [Guide: How Building for Voice Differs from Building for the Screen](http://dev.amazonappservices.com/vuivsgui_guide_download_page.html) downloadable document from Amazon Alexa
-* [Voice Design 101: An Introduction](https://register.gotowebinar.com/register/3527246882938534147) video from Amazon Alexa
+* [Voice Design 101: An Introduction](https://www.youtube.com/watch?v=XdUooJoTKcA) video from Amazon Alexa
 * [Google Assistant - Conversation Design](https://designguidelines.withgoogle.com/conversation/conversation-design/welcome.html#welcome-how-to-use-this-site) documentation
 * [How to Design Voice User Interfaces](https://www.interaction-design.org/literature/article/how-to-design-voice-user-interfaces) article, 2018
 
