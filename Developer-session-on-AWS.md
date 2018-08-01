@@ -1,6 +1,9 @@
 ## Announcement
 * [Tweet by Patrick Lagioia](https://twitter.com/p_lagioia/status/1019986278324973568)
 
+## Presentation
+* [Slides on GCCollab.ca](https://gccollab.ca/event_calendar/view/977182/alexa-proof-of-concept-developer-session)
+
 ## Notes from July 19
 * AWS infrastructure in Regions
 * Availability zones within each region
